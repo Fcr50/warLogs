@@ -10,8 +10,8 @@
       "opponent": {
         "name": "LVI Esport",
         "tag": "#2LQJRP8VV",
-        "stars": 69,
-        "destructionPercentage": 69.4,
+        "stars": 71,
+        "destructionPercentage": 71.42857,
         "members": [
           {
             "tag": "#CJC0PQ8G",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 23,
-        "destructionPercentage": 27.428572
+        "stars": 30,
+        "destructionPercentage": 33.314285
       },
       "sixHourNonAttackers": [
         {
@@ -206,11 +206,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#8CJ8YJY0P",
-          "name": "ChrolloLucilfer",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#LQQRGJ8VU",
           "name": "i-Vinni",
           "townhallLevel": 19
@@ -228,11 +223,6 @@
         {
           "tag": "#GJ2LQVQJ",
           "name": "Fer",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#GRLPU9R9",
-          "name": "Eder",
           "townhallLevel": 19
         },
         {
@@ -364,7 +354,14 @@
           "townhallLevel": 19,
           "mapPosition": 29,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 71,
+              "attackerTag": "#29QP99CJ8",
+              "attackerMapPosition": 19
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -454,7 +451,20 @@
           "name": "ChrolloLucilfer",
           "townhallLevel": 19,
           "mapPosition": 16,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 39,
+              "defenderTag": "#Y89JJPP"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 40,
+              "defenderTag": "#GVJ880CQ"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -610,7 +620,14 @@
           "name": "Eder",
           "townhallLevel": 19,
           "mapPosition": 23,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 93,
+              "order": 38,
+              "defenderTag": "#29VRL8QYR"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
