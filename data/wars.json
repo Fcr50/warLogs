@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 35,
-        "destructionPercentage": 36.45714
+        "stars": 40,
+        "destructionPercentage": 42
       },
       "sixHourNonAttackers": [
         {
@@ -246,11 +246,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#80LUCC9YV",
-          "name": "Lobo ®",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#GGVCRYP8P",
           "name": "gui",
           "townhallLevel": 19
@@ -259,11 +254,6 @@
           "tag": "#GQU9Y0CQ8",
           "name": "Scok♤",
           "townhallLevel": 19
-        },
-        {
-          "tag": "#VQYCURG0",
-          "name": "Edberg",
-          "townhallLevel": 18
         },
         {
           "tag": "#PPPUQPVJY",
@@ -723,7 +713,14 @@
           "name": "Lobo ®",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 94,
+              "order": 48,
+              "defenderTag": "#YLV09PRG"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -862,7 +859,14 @@
           "name": "Edberg",
           "townhallLevel": 18,
           "mapPosition": 32,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 47,
+              "defenderTag": "#280CUC8YQ"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
