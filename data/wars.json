@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 11,
-        "destructionPercentage": 11.171429
+        "stars": 17,
+        "destructionPercentage": 16.885714
       },
       "sixHourNonAttackers": [
         {
@@ -208,11 +208,6 @@
         {
           "tag": "#8CJ8YJY0P",
           "name": "ChrolloLucilfer",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#2GP2JUU2",
-          "name": "Gustavo Lázaro",
           "townhallLevel": 19
         },
         {
@@ -288,11 +283,6 @@
         {
           "tag": "#GGVCRYP8P",
           "name": "gui",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#P9C0LVLU2",
-          "name": "VINGADOR⚡",
           "townhallLevel": 19
         },
         {
@@ -465,7 +455,20 @@
           "name": "Gustavo Lázaro",
           "townhallLevel": 19,
           "mapPosition": 7,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 24,
+              "defenderTag": "#LJ0Q0GVQ2"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 25,
+              "defenderTag": "#QCYG0Y28"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -708,7 +711,14 @@
           "name": "VINGADOR⚡",
           "townhallLevel": 19,
           "mapPosition": 1,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 95,
+              "order": 23,
+              "defenderTag": "#QCYG0Y28"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
