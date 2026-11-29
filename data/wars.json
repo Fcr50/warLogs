@@ -10,8 +10,8 @@
       "opponent": {
         "name": "LVI Esport",
         "tag": "#2LQJRP8VV",
-        "stars": 71,
-        "destructionPercentage": 71.42857,
+        "stars": 79,
+        "destructionPercentage": 79.71429,
         "members": [
           {
             "tag": "#CJC0PQ8G",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 30,
-        "destructionPercentage": 33.314285
+        "stars": 35,
+        "destructionPercentage": 36.45714
       },
       "sixHourNonAttackers": [
         {
@@ -248,11 +248,6 @@
         {
           "tag": "#80LUCC9YV",
           "name": "Lobo ®",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29JQ2PCVL",
-          "name": "¥vini¥",
           "townhallLevel": 19
         },
         {
@@ -393,7 +388,14 @@
           "townhallLevel": 19,
           "mapPosition": 12,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LJ0Q0GVQ2",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -465,7 +467,14 @@
               "defenderTag": "#GVJ880CQ"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QPJRUCRYV",
+              "attackerMapPosition": 15
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -487,7 +496,14 @@
               "defenderTag": "#QCYG0Y28"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 90,
+              "attackerTag": "#LJ0Q0GVQ2",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -723,7 +739,20 @@
           "name": "¥vini¥",
           "townhallLevel": 19,
           "mapPosition": 21,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 42,
+              "defenderTag": "#GPCR9QYJ"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 43,
+              "defenderTag": "#P9JQLV0P"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
