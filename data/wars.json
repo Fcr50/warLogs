@@ -10,8 +10,8 @@
       "opponent": {
         "name": "LVI Esport",
         "tag": "#2LQJRP8VV",
-        "stars": 48,
-        "destructionPercentage": 47.657143,
+        "stars": 51,
+        "destructionPercentage": 50.514286,
         "members": [
           {
             "tag": "#CJC0PQ8G",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 17,
-        "destructionPercentage": 16.885714
+        "stars": 20,
+        "destructionPercentage": 22.257143
       },
       "sixHourNonAttackers": [
         {
@@ -218,11 +218,6 @@
         {
           "tag": "#G9Y2L9QJJ",
           "name": "Micael",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#GLV8G0LJ",
-          "name": "Luiz",
           "townhallLevel": 19
         },
         {
@@ -294,11 +289,6 @@
           "tag": "#VQYCURG0",
           "name": "Edberg",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
-          "townhallLevel": 19
         },
         {
           "tag": "#PPPUQPVJY",
@@ -515,7 +505,14 @@
           "name": "Luiz",
           "townhallLevel": 19,
           "mapPosition": 17,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 98,
+              "order": 26,
+              "defenderTag": "#2YC8RJRRY"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -525,7 +522,14 @@
           "townhallLevel": 19,
           "mapPosition": 24,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#PRP9989YY",
+              "attackerMapPosition": 25
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -775,7 +779,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 1,
+              "destructionPercentage": 90,
+              "order": 27,
+              "defenderTag": "#P9JQLV0P"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
