@@ -10,8 +10,8 @@
       "opponent": {
         "name": "LVI Esport",
         "tag": "#2LQJRP8VV",
-        "stars": 79,
-        "destructionPercentage": 79.71429,
+        "stars": 82,
+        "destructionPercentage": 82.57143,
         "members": [
           {
             "tag": "#CJC0PQ8G",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 80,
-        "destructionPercentage": 76.942856
+        "stars": 85,
+        "destructionPercentage": 82.48572
       },
       "sixHourNonAttackers": [
         {
@@ -406,7 +406,14 @@
           "townhallLevel": 18,
           "mapPosition": 33,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2YYVJJGP",
+              "attackerMapPosition": 34
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -495,6 +502,12 @@
               "destructionPercentage": 90,
               "attackerTag": "#LJ0Q0GVQ2",
               "attackerMapPosition": 7
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 85,
+              "attackerTag": "#2YYVJJGP",
+              "attackerMapPosition": 34
             }
           ],
           "missedAttacks": 0
@@ -863,7 +876,20 @@
           "name": "gui",
           "townhallLevel": 19,
           "mapPosition": 18,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 69,
+              "defenderTag": "#8YLQ28C02"
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 94,
+              "order": 70,
+              "defenderTag": "#L8PPQCYRJ"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
