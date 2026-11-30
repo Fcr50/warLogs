@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 56,
-        "destructionPercentage": 56.342857
+        "stars": 59,
+        "destructionPercentage": 59.2
       },
       "sixHourNonAttackers": [
         {
@@ -203,11 +203,6 @@
         {
           "tag": "#JCRQGG9P",
           "name": "Rodrigo-br",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#PLU2VCLG",
-          "name": "Phoenix",
           "townhallLevel": 19
         },
         {
@@ -658,7 +653,14 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 4,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 56,
+              "defenderTag": "#9QRP0PP2Q"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
