@@ -156,18 +156,13 @@
         ]
       },
       "clan": {
-        "stars": 40,
-        "destructionPercentage": 42
+        "stars": 44,
+        "destructionPercentage": 44.914288
       },
       "sixHourNonAttackers": [
         {
           "tag": "#VCPY8PG0",
           "name": "LCdr",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8VCUUPPJP",
-          "name": "Satsugai",
           "townhallLevel": 19
         },
         {
@@ -283,7 +278,14 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 11,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 50,
+              "defenderTag": "#UJRYUGCP"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -616,6 +618,12 @@
               "destructionPercentage": 100,
               "order": 6,
               "defenderTag": "#29QP99CJ8"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 49,
+              "defenderTag": "#2YC8RJRRY"
             }
           ],
           "defensesReceived": [],
