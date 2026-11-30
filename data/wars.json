@@ -10,8 +10,8 @@
       "opponent": {
         "name": "LVI Esport",
         "tag": "#2LQJRP8VV",
-        "stars": 103,
-        "destructionPercentage": 99.34286,
+        "stars": 104,
+        "destructionPercentage": 99.88571,
         "members": [
           {
             "tag": "#CJC0PQ8G",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 91,
-        "destructionPercentage": 88.02857
+        "stars": 97,
+        "destructionPercentage": 93.74286
       },
       "sixHourNonAttackers": [
         {
@@ -404,7 +404,20 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 89,
+              "defenderTag": "#PRP9989YY"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 90,
+              "defenderTag": "#Y8CU0VR"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -758,6 +771,12 @@
               "destructionPercentage": 81,
               "attackerTag": "#QYCYR28P",
               "attackerMapPosition": 9
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Y8CU0VR",
+              "attackerMapPosition": 26
             }
           ],
           "missedAttacks": 0
