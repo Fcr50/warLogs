@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 50,
-        "destructionPercentage": 50.62857
+        "stars": 56,
+        "destructionPercentage": 56.342857
       },
       "sixHourNonAttackers": [
         {
@@ -168,11 +168,6 @@
         {
           "tag": "#2R89QJL9Q",
           "name": "Hisoka",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LVPLJVLVG",
-          "name": "zoldyck",
           "townhallLevel": 19
         },
         {
@@ -219,11 +214,6 @@
           "tag": "#VPPQ8VLV",
           "name": "GABRIEL LOBATO",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#29LP0VJV0",
-          "name": "Warlord Raivon",
-          "townhallLevel": 19
         },
         {
           "tag": "#20CY00CU9",
@@ -330,7 +320,14 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 29,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 55,
+              "defenderTag": "#PQLU9090"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
@@ -693,7 +690,14 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 54,
+              "defenderTag": "#8U9VQ9YUR"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
