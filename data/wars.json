@@ -461,7 +461,20 @@
           "name": "GLADIADOR - SP",
           "townhallLevel": 18,
           "mapPosition": 33,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 93,
+              "order": 100,
+              "defenderTag": "#22C982QPU"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 101,
+              "defenderTag": "#QL9QLCRYR"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
