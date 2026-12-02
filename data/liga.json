@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-02T23:30:26.319Z",
+  "generatedAt": "2026-12-02T23:45:32.099Z",
   "state": "inWar",
   "rounds": [
     {
@@ -10,9 +10,9 @@
       "result": "inProgress",
       "opponentName": "ᴋᴀᴛᴛᴇɢᴀᴛ",
       "opponentTag": "#2C2900UCV",
-      "clanStars": 6,
+      "clanStars": 9,
       "opponentStars": 23,
-      "clanDestructionPct": 13.333333333333334,
+      "clanDestructionPct": 20,
       "teamSize": 15,
       "members": [
         {
@@ -60,7 +60,12 @@
           "name": "Gustavo Lázaro",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attack": null
+          "attack": {
+            "defenderTag": "#20L8V22CU",
+            "defenderMapPosition": 1,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#G9Y2L9QJJ",
