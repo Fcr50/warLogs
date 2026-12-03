@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-03T20:00:41.787Z",
+  "generatedAt": "2026-12-03T20:15:29.020Z",
   "state": "inWar",
   "rounds": [
     {
@@ -10,9 +10,9 @@
       "result": "inProgress",
       "opponentName": "ᴋᴀᴛᴛᴇɢᴀᴛ",
       "opponentTag": "#2C2900UCV",
-      "clanStars": 38,
+      "clanStars": 40,
       "opponentStars": 41,
-      "clanDestructionPct": 86.46666666666667,
+      "clanDestructionPct": 92.66666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -123,7 +123,12 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attack": null
+          "attack": {
+            "defenderTag": "#8RG2LQ0Y",
+            "defenderMapPosition": 4,
+            "stars": 2,
+            "destructionPercentage": 93
+          }
         },
         {
           "tag": "#29LP0VJV0",
