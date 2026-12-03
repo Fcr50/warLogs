@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-03T22:45:27.305Z",
+  "generatedAt": "2026-12-03T23:00:36.637Z",
   "state": "inWar",
   "rounds": [
     {
@@ -204,9 +204,9 @@
       "result": "inProgress",
       "opponentName": "KURTBEY",
       "opponentTag": "#2RGJVYJVQ",
-      "clanStars": 14,
+      "clanStars": 17,
       "opponentStars": 18,
-      "clanDestructionPct": 33.2,
+      "clanDestructionPct": 39.86666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -337,7 +337,12 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attack": null
+          "attack": {
+            "defenderTag": "#QRJQ20Y82",
+            "defenderMapPosition": 7,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         }
       ]
     },
