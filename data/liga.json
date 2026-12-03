@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-03T03:30:27.331Z",
+  "generatedAt": "2026-12-03T03:45:27.429Z",
   "state": "inWar",
   "rounds": [
     {
@@ -10,9 +10,9 @@
       "result": "inProgress",
       "opponentName": "ᴋᴀᴛᴛᴇɢᴀᴛ",
       "opponentTag": "#2C2900UCV",
-      "clanStars": 20,
+      "clanStars": 23,
       "opponentStars": 26,
-      "clanDestructionPct": 46.46666666666667,
+      "clanDestructionPct": 53.13333333333333,
       "teamSize": 15,
       "members": [
         {
@@ -153,7 +153,12 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attack": null
+          "attack": {
+            "defenderTag": "#VPYVCQV",
+            "defenderMapPosition": 8,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         }
       ]
     },
