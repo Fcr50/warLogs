@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-02T23:45:32.099Z",
+  "generatedAt": "2026-12-03T00:00:35.762Z",
   "state": "inWar",
   "rounds": [
     {
@@ -10,9 +10,9 @@
       "result": "inProgress",
       "opponentName": "ᴋᴀᴛᴛᴇɢᴀᴛ",
       "opponentTag": "#2C2900UCV",
-      "clanStars": 9,
+      "clanStars": 11,
       "opponentStars": 23,
-      "clanDestructionPct": 20,
+      "clanDestructionPct": 26.466666666666665,
       "teamSize": 15,
       "members": [
         {
@@ -79,7 +79,12 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 7,
-          "attack": null
+          "attack": {
+            "defenderTag": "#LPUULRJY",
+            "defenderMapPosition": 5,
+            "stars": 2,
+            "destructionPercentage": 97
+          }
         },
         {
           "tag": "#L8RG2PV0G",
