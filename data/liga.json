@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-04T02:30:29.718Z",
+  "generatedAt": "2026-12-04T02:45:26.972Z",
   "state": "inWar",
   "rounds": [
     {
@@ -204,9 +204,9 @@
       "result": "inProgress",
       "opponentName": "KURTBEY",
       "opponentTag": "#2RGJVYJVQ",
-      "clanStars": 21,
+      "clanStars": 24,
       "opponentStars": 21,
-      "clanDestructionPct": 52.93333333333333,
+      "clanDestructionPct": 59.6,
       "teamSize": 15,
       "members": [
         {
@@ -235,7 +235,12 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attack": null
+          "attack": {
+            "defenderTag": "#UJ20YJRQ",
+            "defenderMapPosition": 14,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#8CJ8YJY0P",
