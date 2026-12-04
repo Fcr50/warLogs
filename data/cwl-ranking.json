@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:00:36.636Z",
+  "generatedAt": "2026-12-04T15:15:25.761Z",
   "totalWars": 28,
   "liveWar": {
     "opponentName": "Ninja Bakery",
@@ -7,6 +7,42 @@
     "totalAttacksExpected": 60
   },
   "ranking": [
+    {
+      "player": {
+        "tag": "#YRCLVY099",
+        "name": "GLADIADOR - SP",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 1.835598309953153,
+        "rawScore": 1.835598309953153,
+        "confidence": 1,
+        "tier": "C",
+        "attackScore": 2.46859668473696,
+        "defenseScore": 0.08129366659737726,
+        "reliability": 0.7535714285714286,
+        "formScore": 2.585,
+        "warsInRoster": 29,
+        "attacksUsed": 47,
+        "attacksAvailable": 58,
+        "avgDestruction": 89.12765957446808,
+        "totalAttacks": 47,
+        "totalStars": 107,
+        "count3Stars": 19,
+        "avgStars": 2.276595744680851,
+        "threeStarRate": 0.40425531914893614,
+        "totalMissed": 4,
+        "avgPositionDiff": -4.23404255319149,
+        "hasAnyDefense": true,
+        "hadTh17": true,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
     {
       "player": {
         "tag": "#QRJG880R0",
@@ -138,7 +174,7 @@
       "totalAttacks": 47,
       "warsInRoster": 36,
       "totalMissed": 13,
-      "rank": 15,
+      "rank": 16,
       "prevRank": 15,
       "normalizedScore": 52.2
     },
@@ -234,7 +270,7 @@
       "totalAttacks": 27,
       "warsInRoster": 20,
       "totalMissed": 8,
-      "rank": 17,
+      "rank": 18,
       "prevRank": 17,
       "normalizedScore": 40.59
     },
@@ -246,7 +282,7 @@
       "totalAttacks": 4,
       "warsInRoster": 3,
       "totalMissed": 0,
-      "rank": 18,
+      "rank": 19,
       "prevRank": 18,
       "normalizedScore": 22.71
     },
@@ -278,9 +314,20 @@
       "totalAttacks": 10,
       "warsInRoster": 8,
       "totalMissed": 4,
-      "rank": 20,
+      "rank": 21,
       "prevRank": 20,
       "normalizedScore": 11.05
+    },
+    "#YRCLVY099": {
+      "tier": "B",
+      "score": 1.835598309953153,
+      "avgStars": 2.276595744680851,
+      "totalStars": 107,
+      "totalAttacks": 47,
+      "warsInRoster": 29,
+      "totalMissed": 4,
+      "rank": 15,
+      "normalizedScore": 52.45
     },
     "#QRJG880R0": {
       "tier": "B",
@@ -290,7 +337,7 @@
       "totalAttacks": 22,
       "warsInRoster": 12,
       "totalMissed": 2,
-      "rank": 16,
+      "rank": 17,
       "prevRank": 16,
       "normalizedScore": 47.5
     },
@@ -302,7 +349,7 @@
       "totalAttacks": 4,
       "warsInRoster": 2,
       "totalMissed": 0,
-      "rank": 19,
+      "rank": 20,
       "prevRank": 19,
       "normalizedScore": 12.68
     },
@@ -314,7 +361,7 @@
       "totalAttacks": 1,
       "warsInRoster": 2,
       "totalMissed": 3,
-      "rank": 21,
+      "rank": 22,
       "prevRank": 21,
       "normalizedScore": -9
     },
