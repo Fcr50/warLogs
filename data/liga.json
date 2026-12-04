@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-04T23:30:36.832Z",
+  "generatedAt": "2026-12-04T23:45:22.256Z",
   "state": "inWar",
   "rounds": [
     {
@@ -398,9 +398,9 @@
       "result": "inProgress",
       "opponentName": "This is TURKEY",
       "opponentTag": "#P9YRJVYJ",
-      "clanStars": 12,
+      "clanStars": 15,
       "opponentStars": 6,
-      "clanDestructionPct": 26.666666666666668,
+      "clanDestructionPct": 33.333333333333336,
       "teamSize": 15,
       "members": [
         {
@@ -415,7 +415,12 @@
           "name": "Gs.prieto",
           "townhallLevel": 19,
           "mapPosition": 15,
-          "attack": null
+          "attack": {
+            "defenderTag": "#JVCL0228",
+            "defenderMapPosition": 17,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#LVPLJVLVG",
