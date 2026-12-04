@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-04T00:15:25.166Z",
+  "generatedAt": "2026-12-04T00:31:14.168Z",
   "state": "inWar",
   "rounds": [
     {
@@ -204,9 +204,9 @@
       "result": "inProgress",
       "opponentName": "KURTBEY",
       "opponentTag": "#2RGJVYJVQ",
-      "clanStars": 20,
+      "clanStars": 21,
       "opponentStars": 21,
-      "clanDestructionPct": 46.53333333333333,
+      "clanDestructionPct": 52.93333333333333,
       "teamSize": 15,
       "members": [
         {
@@ -292,7 +292,12 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attack": null
+          "attack": {
+            "defenderTag": "#Y0PQ08VV8",
+            "defenderMapPosition": 9,
+            "stars": 1,
+            "destructionPercentage": 96
+          }
         },
         {
           "tag": "#2QLC0JUP0",
