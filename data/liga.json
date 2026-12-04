@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-04T21:45:26.016Z",
+  "generatedAt": "2026-12-04T22:00:32.572Z",
   "state": "inWar",
   "rounds": [
     {
@@ -398,9 +398,9 @@
       "result": "inProgress",
       "opponentName": "This is TURKEY",
       "opponentTag": "#P9YRJVYJ",
-      "clanStars": 0,
-      "opponentStars": 0,
-      "clanDestructionPct": 0,
+      "clanStars": 6,
+      "opponentStars": 6,
+      "clanDestructionPct": 13.333333333333334,
       "teamSize": 15,
       "members": [
         {
@@ -450,7 +450,12 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attack": null
+          "attack": {
+            "defenderTag": "#80RUJ8YLJ",
+            "defenderMapPosition": 8,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#L8RG2PV0G",
@@ -485,7 +490,12 @@
           "name": "gui",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attack": null
+          "attack": {
+            "defenderTag": "#QLGG8CP28",
+            "defenderMapPosition": 7,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#P9C0LVLU2",
