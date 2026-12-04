@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-04T18:00:36.013Z",
+  "generatedAt": "2026-12-04T18:15:22.130Z",
   "state": "inWar",
   "rounds": [
     {
@@ -204,9 +204,9 @@
       "result": "inProgress",
       "opponentName": "KURTBEY",
       "opponentTag": "#2RGJVYJVQ",
-      "clanStars": 38,
+      "clanStars": 41,
       "opponentStars": 43,
-      "clanDestructionPct": 92.73333333333333,
+      "clanDestructionPct": 99.4,
       "teamSize": 15,
       "members": [
         {
@@ -358,7 +358,12 @@
           "name": "VINGADOR⚡",
           "townhallLevel": 19,
           "mapPosition": 1,
-          "attack": null
+          "attack": {
+            "defenderTag": "#88VYCLCP8",
+            "defenderMapPosition": 1,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#YPVQVU982",
