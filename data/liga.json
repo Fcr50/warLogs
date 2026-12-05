@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-05T16:00:31.253Z",
+  "generatedAt": "2026-12-05T16:15:28.825Z",
   "state": "inWar",
   "rounds": [
     {
@@ -398,9 +398,9 @@
       "result": "inProgress",
       "opponentName": "This is TURKEY",
       "opponentTag": "#P9YRJVYJ",
-      "clanStars": 41,
+      "clanStars": 44,
       "opponentStars": 34,
-      "clanDestructionPct": 91.6,
+      "clanDestructionPct": 98.26666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -432,7 +432,12 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attack": null
+          "attack": {
+            "defenderTag": "#2UCGLUYR9",
+            "defenderMapPosition": 23,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#2QL0VR9GU",
