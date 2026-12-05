@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-05T23:30:27.661Z",
+  "generatedAt": "2026-12-05T23:45:22.794Z",
   "state": "inWar",
   "rounds": [
     {
@@ -592,9 +592,9 @@
       "result": "inProgress",
       "opponentName": "Sylhet Royals",
       "opponentTag": "#980VQYQG",
-      "clanStars": 15,
+      "clanStars": 21,
       "opponentStars": 0,
-      "clanDestructionPct": 33.333333333333336,
+      "clanDestructionPct": 46.666666666666664,
       "teamSize": 15,
       "members": [
         {
@@ -678,7 +678,12 @@
           "name": "Eder",
           "townhallLevel": 19,
           "mapPosition": 18,
-          "attack": null
+          "attack": {
+            "defenderTag": "#9PVYCG00L",
+            "defenderMapPosition": 16,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#80LUCC9YV",
@@ -725,7 +730,12 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attack": null
+          "attack": {
+            "defenderTag": "#80P8QY2C0",
+            "defenderMapPosition": 8,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         }
       ]
     },
