@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-05T23:15:26.599Z",
+  "generatedAt": "2026-12-05T23:30:27.661Z",
   "state": "inWar",
   "rounds": [
     {
@@ -592,9 +592,9 @@
       "result": "inProgress",
       "opponentName": "Sylhet Royals",
       "opponentTag": "#980VQYQG",
-      "clanStars": 12,
+      "clanStars": 15,
       "opponentStars": 0,
-      "clanDestructionPct": 26.666666666666668,
+      "clanDestructionPct": 33.333333333333336,
       "teamSize": 15,
       "members": [
         {
@@ -623,7 +623,12 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 14,
-          "attack": null
+          "attack": {
+            "defenderTag": "#8QY2L0JJ9",
+            "defenderMapPosition": 11,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#2GP2JUU2",
