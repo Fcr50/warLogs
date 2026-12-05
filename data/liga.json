@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-05T22:00:37.462Z",
+  "generatedAt": "2026-12-05T22:15:27.878Z",
   "state": "inWar",
   "rounds": [
     {
@@ -592,9 +592,9 @@
       "result": "inProgress",
       "opponentName": "Sylhet Royals",
       "opponentTag": "#980VQYQG",
-      "clanStars": 3,
+      "clanStars": 9,
       "opponentStars": 0,
-      "clanDestructionPct": 6.666666666666667,
+      "clanDestructionPct": 20,
       "teamSize": 15,
       "members": [
         {
@@ -642,7 +642,12 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 11,
-          "attack": null
+          "attack": {
+            "defenderTag": "#890JPRJRR",
+            "defenderMapPosition": 3,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#QGQJGURCL",
@@ -656,7 +661,12 @@
           "name": "joaoaoaoao",
           "townhallLevel": 19,
           "mapPosition": 17,
-          "attack": null
+          "attack": {
+            "defenderTag": "#2QRGRUVYJ",
+            "defenderMapPosition": 12,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#GRLPU9R9",
