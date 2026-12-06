@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-06T22:15:28.597Z",
+  "generatedAt": "2026-12-06T22:30:32.087Z",
   "state": "inWar",
   "rounds": [
     {
@@ -786,9 +786,9 @@
       "result": "inProgress",
       "opponentName": "2nd Brigade CWL",
       "opponentTag": "#22CY80GLR",
-      "clanStars": 13,
-      "opponentStars": 0,
-      "clanDestructionPct": 32,
+      "clanStars": 16,
+      "opponentStars": 2,
+      "clanDestructionPct": 38.666666666666664,
       "teamSize": 15,
       "members": [
         {
@@ -817,7 +817,12 @@
           "name": "Gustavo Lázaro",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attack": null
+          "attack": {
+            "defenderTag": "#YPYRQPL00",
+            "defenderMapPosition": 1,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#G9Y2L9QJJ",
