@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-06T23:00:32.792Z",
+  "generatedAt": "2026-12-06T23:15:28.447Z",
   "state": "inWar",
   "rounds": [
     {
@@ -786,9 +786,9 @@
       "result": "inProgress",
       "opponentName": "2nd Brigade CWL",
       "opponentTag": "#22CY80GLR",
-      "clanStars": 16,
+      "clanStars": 18,
       "opponentStars": 2,
-      "clanDestructionPct": 38.666666666666664,
+      "clanDestructionPct": 44.4,
       "teamSize": 15,
       "members": [
         {
@@ -891,7 +891,12 @@
           "name": "MarlonM",
           "townhallLevel": 19,
           "mapPosition": 4,
-          "attack": null
+          "attack": {
+            "defenderTag": "#YUR922U9J",
+            "defenderMapPosition": 4,
+            "stars": 2,
+            "destructionPercentage": 86
+          }
         },
         {
           "tag": "#GGVCRYP8P",
