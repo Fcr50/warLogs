@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-07T22:25:23.407Z",
+  "generatedAt": "2026-12-07T22:40:28.034Z",
   "state": "inWar",
   "rounds": [
     {
@@ -980,9 +980,9 @@
       "result": "inProgress",
       "opponentName": "Angels Academy",
       "opponentTag": "#2GLLUCPUJ",
-      "clanStars": 3,
+      "clanStars": 8,
       "opponentStars": 9,
-      "clanDestructionPct": 6.666666666666667,
+      "clanDestructionPct": 19.466666666666665,
       "teamSize": 15,
       "members": [
         {
@@ -1004,7 +1004,12 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attack": null
+          "attack": {
+            "defenderTag": "#P88R8JGQ2",
+            "defenderMapPosition": 18,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#2QL0VR9GU",
@@ -1072,7 +1077,12 @@
           "name": "gui",
           "townhallLevel": 19,
           "mapPosition": 13,
-          "attack": null
+          "attack": {
+            "defenderTag": "#JJJYQC92",
+            "defenderMapPosition": 14,
+            "stars": 2,
+            "destructionPercentage": 92
+          }
         },
         {
           "tag": "#P9C0LVLU2",
