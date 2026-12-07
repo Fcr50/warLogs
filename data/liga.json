@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-07T15:15:25.872Z",
+  "generatedAt": "2026-12-07T15:30:33.244Z",
   "state": "inWar",
   "rounds": [
     {
@@ -786,9 +786,9 @@
       "result": "inProgress",
       "opponentName": "2nd Brigade CWL",
       "opponentTag": "#22CY80GLR",
-      "clanStars": 27,
+      "clanStars": 29,
       "opponentStars": 29,
-      "clanDestructionPct": 64.4,
+      "clanDestructionPct": 70,
       "teamSize": 15,
       "members": [
         {
@@ -846,7 +846,12 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attack": null
+          "attack": {
+            "defenderTag": "#2RLJ99QCY",
+            "defenderMapPosition": 9,
+            "stars": 2,
+            "destructionPercentage": 84
+          }
         },
         {
           "tag": "#L8RG2PV0G",
@@ -975,6 +980,13 @@
           "attack": null
         },
         {
+          "tag": "#LVPLJVLVG",
+          "name": "zoldyck",
+          "townhallLevel": 19,
+          "mapPosition": 19,
+          "attack": null
+        },
+        {
           "tag": "#2QL0VR9GU",
           "name": "Marcola",
           "townhallLevel": 19,
@@ -1000,13 +1012,6 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attack": null
-        },
-        {
-          "tag": "#QGQJGURCL",
-          "name": "SAFONOV",
-          "townhallLevel": 19,
-          "mapPosition": 7,
           "attack": null
         },
         {
