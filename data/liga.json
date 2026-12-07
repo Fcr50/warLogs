@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-07T21:55:23.570Z",
+  "generatedAt": "2026-12-07T22:10:31.200Z",
   "state": "inWar",
   "rounds": [
     {
@@ -980,9 +980,9 @@
       "result": "inProgress",
       "opponentName": "Angels Academy",
       "opponentTag": "#2GLLUCPUJ",
-      "clanStars": 0,
-      "opponentStars": 3,
-      "clanDestructionPct": 0,
+      "clanStars": 3,
+      "opponentStars": 9,
+      "clanDestructionPct": 6.666666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -1011,7 +1011,12 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attack": null
+          "attack": {
+            "defenderTag": "#R0U8LUGU",
+            "defenderMapPosition": 8,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#8CJ8YJY0P",
