@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-07T19:00:32.684Z",
+  "generatedAt": "2026-12-07T19:50:06.593Z",
   "state": "inWar",
   "rounds": [
     {
@@ -786,9 +786,9 @@
       "result": "inProgress",
       "opponentName": "2nd Brigade CWL",
       "opponentTag": "#22CY80GLR",
-      "clanStars": 38,
+      "clanStars": 41,
       "opponentStars": 37,
-      "clanDestructionPct": 90,
+      "clanDestructionPct": 96.66666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -892,7 +892,12 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 7,
-          "attack": null
+          "attack": {
+            "defenderTag": "#YYY2PCRLR",
+            "defenderMapPosition": 16,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#80LUCC9YV",
