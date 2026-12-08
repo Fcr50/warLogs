@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-08T22:40:24.904Z",
+  "generatedAt": "2026-12-08T22:55:24.289Z",
   "state": "inWar",
   "rounds": [
     {
@@ -1174,9 +1174,9 @@
       "result": "inProgress",
       "opponentName": "Frente Camaleon",
       "opponentTag": "#20LQRPC0",
-      "clanStars": 9,
+      "clanStars": 12,
       "opponentStars": 3,
-      "clanDestructionPct": 20,
+      "clanDestructionPct": 26.666666666666668,
       "teamSize": 15,
       "members": [
         {
@@ -1224,7 +1224,12 @@
           "name": "Gustavo Lázaro",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attack": null
+          "attack": {
+            "defenderTag": "#P9JVLLVYP",
+            "defenderMapPosition": 3,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#G9Y2L9QJJ",
