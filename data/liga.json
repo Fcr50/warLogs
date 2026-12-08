@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-08T22:10:28.792Z",
+  "generatedAt": "2026-12-08T22:25:21.275Z",
   "state": "inWar",
   "rounds": [
     {
@@ -1170,13 +1170,13 @@
     {
       "round": 7,
       "warTag": "#8L09C80PR",
-      "state": "preparation",
+      "state": "inWar",
       "result": "inProgress",
       "opponentName": "Frente Camaleon",
       "opponentTag": "#20LQRPC0",
-      "clanStars": 0,
-      "opponentStars": 0,
-      "clanDestructionPct": 0,
+      "clanStars": 6,
+      "opponentStars": 3,
+      "clanDestructionPct": 13.333333333333334,
       "teamSize": 15,
       "members": [
         {
@@ -1205,7 +1205,12 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 11,
-          "attack": null
+          "attack": {
+            "defenderTag": "#LVGP2CLG",
+            "defenderMapPosition": 11,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#8CJ8YJY0P",
@@ -1233,7 +1238,12 @@
           "name": "joaoaoaoao",
           "townhallLevel": 19,
           "mapPosition": 16,
-          "attack": null
+          "attack": {
+            "defenderTag": "#G2ULYPLV",
+            "defenderMapPosition": 12,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#PLU2VCLG",
