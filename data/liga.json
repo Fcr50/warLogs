@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-08T20:25:27.794Z",
+  "generatedAt": "2026-12-08T20:40:26.998Z",
   "state": "inWar",
   "rounds": [
     {
@@ -980,9 +980,9 @@
       "result": "inProgress",
       "opponentName": "Angels Academy",
       "opponentTag": "#2GLLUCPUJ",
-      "clanStars": 40,
+      "clanStars": 43,
       "opponentStars": 45,
-      "clanDestructionPct": 92.13333333333334,
+      "clanDestructionPct": 98.8,
       "teamSize": 15,
       "members": [
         {
@@ -1062,7 +1062,12 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attack": null
+          "attack": {
+            "defenderTag": "#YVCVY2VU8",
+            "defenderMapPosition": 15,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#L8RG2PV0G",
