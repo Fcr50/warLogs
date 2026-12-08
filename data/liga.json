@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-07T23:55:22.845Z",
+  "generatedAt": "2026-12-08T00:10:24.360Z",
   "state": "inWar",
   "rounds": [
     {
@@ -980,9 +980,9 @@
       "result": "inProgress",
       "opponentName": "Angels Academy",
       "opponentTag": "#2GLLUCPUJ",
-      "clanStars": 11,
+      "clanStars": 14,
       "opponentStars": 24,
-      "clanDestructionPct": 26.133333333333333,
+      "clanDestructionPct": 32.8,
       "teamSize": 15,
       "members": [
         {
@@ -1075,7 +1075,12 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attack": null
+          "attack": {
+            "defenderTag": "#YCR2RVJQ",
+            "defenderMapPosition": 3,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#GGVCRYP8P",
