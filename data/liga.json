@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-08T14:10:26.196Z",
+  "generatedAt": "2026-12-08T14:25:27.529Z",
   "state": "inWar",
   "rounds": [
     {
@@ -980,9 +980,9 @@
       "result": "inProgress",
       "opponentName": "Angels Academy",
       "opponentTag": "#2GLLUCPUJ",
-      "clanStars": 34,
+      "clanStars": 37,
       "opponentStars": 42,
-      "clanDestructionPct": 78.8,
+      "clanDestructionPct": 85.46666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -1088,7 +1088,12 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attack": null
+          "attack": {
+            "defenderTag": "#YR0YQ08G0",
+            "defenderMapPosition": 11,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#29LP0VJV0",
