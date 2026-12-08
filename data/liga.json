@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-08T03:40:25.526Z",
+  "generatedAt": "2026-12-08T03:55:34.010Z",
   "state": "inWar",
   "rounds": [
     {
@@ -980,9 +980,9 @@
       "result": "inProgress",
       "opponentName": "Angels Academy",
       "opponentTag": "#2GLLUCPUJ",
-      "clanStars": 25,
+      "clanStars": 28,
       "opponentStars": 30,
-      "clanDestructionPct": 58.8,
+      "clanDestructionPct": 65.46666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -1133,7 +1133,12 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 14,
-          "attack": null
+          "attack": {
+            "defenderTag": "#PRQCR9QYC",
+            "defenderMapPosition": 4,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         }
       ]
     },
