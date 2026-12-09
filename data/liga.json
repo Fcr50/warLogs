@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-09T02:55:24.411Z",
+  "generatedAt": "2026-12-09T03:10:35.300Z",
   "state": "inWar",
   "rounds": [
     {
@@ -1174,9 +1174,9 @@
       "result": "inProgress",
       "opponentName": "Frente Camaleon",
       "opponentTag": "#20LQRPC0",
-      "clanStars": 28,
+      "clanStars": 31,
       "opponentStars": 8,
-      "clanDestructionPct": 66.6,
+      "clanDestructionPct": 73.26666666666667,
       "teamSize": 15,
       "members": [
         {
@@ -1270,7 +1270,12 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attack": null
+          "attack": {
+            "defenderTag": "#8LUUPL9VJ",
+            "defenderMapPosition": 2,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#29LP0VJV0",
