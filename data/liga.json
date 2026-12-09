@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "generatedAt": "2026-12-09T01:40:31.258Z",
+  "generatedAt": "2026-12-09T01:55:26.437Z",
   "state": "inWar",
   "rounds": [
     {
@@ -1174,9 +1174,9 @@
       "result": "inProgress",
       "opponentName": "Frente Camaleon",
       "opponentTag": "#20LQRPC0",
-      "clanStars": 24,
+      "clanStars": 27,
       "opponentStars": 8,
-      "clanDestructionPct": 53.333333333333336,
+      "clanDestructionPct": 60,
       "teamSize": 15,
       "members": [
         {
@@ -1198,7 +1198,12 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attack": null
+          "attack": {
+            "defenderTag": "#PQR9GQ8Q",
+            "defenderMapPosition": 16,
+            "stars": 3,
+            "destructionPercentage": 100
+          }
         },
         {
           "tag": "#2QL0VR9GU",
