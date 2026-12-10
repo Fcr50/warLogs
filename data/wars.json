@@ -10,8 +10,8 @@
       "opponent": {
         "name": "ابناء الجزائر",
         "tag": "#2G0VVC8GQ",
-        "stars": 0,
-        "destructionPercentage": 0,
+        "stars": 6,
+        "destructionPercentage": 8,
         "members": [
           {
             "tag": "#YP08PCYYL",
@@ -116,8 +116,8 @@
         ]
       },
       "clan": {
-        "stars": 0,
-        "destructionPercentage": 0
+        "stars": 6,
+        "destructionPercentage": 8
       },
       "sixHourNonAttackers": [
         {
@@ -128,11 +128,6 @@
         {
           "tag": "#QQC8P9C9R",
           "name": "Gs.prieto",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LVPLJVLVG",
-          "name": "zoldyck",
           "townhallLevel": 19
         },
         {
@@ -211,11 +206,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#2QLC0JUP0",
-          "name": "MarlonM",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#GGVCRYP8P",
           "name": "gui",
           "townhallLevel": 19
@@ -270,7 +260,14 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 22,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 2,
+              "defenderTag": "#Y9QPQPY8C"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -414,7 +411,14 @@
           "name": "MarlonM",
           "townhallLevel": 19,
           "mapPosition": 4,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "defenderTag": "#9Y0PCL8J2"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -433,7 +437,14 @@
           "townhallLevel": 19,
           "mapPosition": 1,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9J2GYV0L9",
+              "attackerMapPosition": 3
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -442,7 +453,14 @@
           "townhallLevel": 19,
           "mapPosition": 2,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2RC0PRRGR",
+              "attackerMapPosition": 2
+            }
+          ],
           "missedAttacks": 0
         },
         {
