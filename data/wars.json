@@ -10,8 +10,8 @@
       "opponent": {
         "name": "ابناء الجزائر",
         "tag": "#2G0VVC8GQ",
-        "stars": 15,
-        "destructionPercentage": 20,
+        "stars": 21,
+        "destructionPercentage": 28,
         "members": [
           {
             "tag": "#YP08PCYYL",
@@ -116,8 +116,8 @@
         ]
       },
       "clan": {
-        "stars": 21,
-        "destructionPercentage": 28
+        "stars": 27,
+        "destructionPercentage": 36
       },
       "sixHourNonAttackers": [
         {
@@ -156,11 +156,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#QGQJGURCL",
-          "name": "SAFONOV",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#GJ2LQVQJ",
           "name": "Fer",
           "townhallLevel": 19
@@ -173,11 +168,6 @@
         {
           "tag": "#GRLPU9R9",
           "name": "Eder",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#PLU2VCLG",
-          "name": "Phoenix",
           "townhallLevel": 19
         },
         {
@@ -279,7 +269,14 @@
           "townhallLevel": 19,
           "mapPosition": 9,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#YCCYUPJ9L",
+              "attackerMapPosition": 25
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -312,7 +309,14 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 16,
+              "defenderTag": "#9V8UPYCJ8"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -355,7 +359,14 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 14,
+              "defenderTag": "#9VGRQQP99"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -442,7 +453,14 @@
               "defenderTag": "#9Y0PCL8J2"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9JLQ2UCJQ",
+              "attackerMapPosition": 18
+            }
+          ],
           "missedAttacks": 0
         },
         {
