@@ -10,8 +10,8 @@
       "opponent": {
         "name": "ابناء الجزائر",
         "tag": "#2G0VVC8GQ",
-        "stars": 30,
-        "destructionPercentage": 40,
+        "stars": 36,
+        "destructionPercentage": 49.52,
         "members": [
           {
             "tag": "#YP08PCYYL",
@@ -230,7 +230,14 @@
           "townhallLevel": 19,
           "mapPosition": 17,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 0,
+              "destructionPercentage": 38,
+              "attackerTag": "#Y89G2JV9Y",
+              "attackerMapPosition": 5
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -426,7 +433,14 @@
               "defenderTag": "#CUVGYLC2"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#CUVGYLC2",
+              "attackerMapPosition": 20
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -503,7 +517,14 @@
               "defenderTag": "#Y9RLJPQLY"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Y89G2JV9Y",
+              "attackerMapPosition": 5
+            }
+          ],
           "missedAttacks": 0
         },
         {
