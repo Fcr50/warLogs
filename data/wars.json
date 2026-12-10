@@ -10,8 +10,8 @@
       "opponent": {
         "name": "ابناء الجزائر",
         "tag": "#2G0VVC8GQ",
-        "stars": 8,
-        "destructionPercentage": 11.52,
+        "stars": 12,
+        "destructionPercentage": 16,
         "members": [
           {
             "tag": "#YP08PCYYL",
@@ -116,8 +116,8 @@
         ]
       },
       "clan": {
-        "stars": 12,
-        "destructionPercentage": 16
+        "stars": 15,
+        "destructionPercentage": 20
       },
       "sixHourNonAttackers": [
         {
@@ -198,11 +198,6 @@
         {
           "tag": "#80LUCC9YV",
           "name": "Lobo ®",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29JQ2PCVL",
-          "name": "¥vini¥",
           "townhallLevel": 19
         },
         {
@@ -321,7 +316,14 @@
           "townhallLevel": 19,
           "mapPosition": 8,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9VGRQQP99",
+              "attackerMapPosition": 6
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -386,6 +388,12 @@
           "attacks": [],
           "defensesReceived": [
             {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Y99LJ8GLG",
+              "attackerMapPosition": 19
+            },
+            {
               "stars": 2,
               "destructionPercentage": 88,
               "attackerTag": "#9VGRQQP99",
@@ -399,7 +407,14 @@
           "name": "¥vini¥",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 10,
+              "defenderTag": "#Y99LJ8GLG"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
