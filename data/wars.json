@@ -116,8 +116,8 @@
         ]
       },
       "clan": {
-        "stars": 39,
-        "destructionPercentage": 52
+        "stars": 41,
+        "destructionPercentage": 55.72
       },
       "sixHourNonAttackers": [
         {
@@ -129,11 +129,6 @@
           "tag": "#YRCLVY099",
           "name": "GLADIADOR - SP",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#2GP2JUU2",
-          "name": "Gustavo Lázaro",
-          "townhallLevel": 19
         },
         {
           "tag": "#LQQRGJ8VU",
@@ -309,7 +304,14 @@
           "name": "Gustavo Lázaro",
           "townhallLevel": 19,
           "mapPosition": 9,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 93,
+              "order": 33,
+              "defenderTag": "#PCC90U9G8"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
