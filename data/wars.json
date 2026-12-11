@@ -116,8 +116,8 @@
         ]
       },
       "clan": {
-        "stars": 33,
-        "destructionPercentage": 44
+        "stars": 39,
+        "destructionPercentage": 52
       },
       "sixHourNonAttackers": [
         {
@@ -126,19 +126,9 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#2QL0VR9GU",
-          "name": "Marcola",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#YRCLVY099",
           "name": "GLADIADOR - SP",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#8CJ8YJY0P",
-          "name": "ChrolloLucilfer",
-          "townhallLevel": 19
         },
         {
           "tag": "#2GP2JUU2",
@@ -271,7 +261,14 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 11,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 32,
+              "defenderTag": "#LCVGJVUYG"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -296,7 +293,14 @@
           "name": "ChrolloLucilfer",
           "townhallLevel": 19,
           "mapPosition": 14,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 31,
+              "defenderTag": "#YQYGV0QYY"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
