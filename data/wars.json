@@ -116,8 +116,8 @@
         ]
       },
       "clan": {
-        "stars": 41,
-        "destructionPercentage": 55.72
+        "stars": 50,
+        "destructionPercentage": 66.24
       },
       "sixHourNonAttackers": [
         {
@@ -141,23 +141,8 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#L8RG2PV0G",
-          "name": "joaoaoaoao",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#GRLPU9R9",
           "name": "Eder",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29LP0VJV0",
-          "name": "Warlord Raivon",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#80LUCC9YV",
-          "name": "Lobo ®",
           "townhallLevel": 19
         },
         {
@@ -391,7 +376,20 @@
           "name": "joaoaoaoao",
           "townhallLevel": 19,
           "mapPosition": 18,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 34,
+              "defenderTag": "#LC080VRCP"
+            },
+            {
+              "stars": 1,
+              "destructionPercentage": 70,
+              "order": 35,
+              "defenderTag": "#PCC90U9G8"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -432,7 +430,20 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 36,
+              "defenderTag": "#Y89G2JV9Y"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 37,
+              "defenderTag": "#PCC90U9G8"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -471,7 +482,14 @@
           "name": "Lobo ®",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 56,
+              "order": 38,
+              "defenderTag": "#9J2GYV0L9"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
