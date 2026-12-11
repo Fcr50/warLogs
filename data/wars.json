@@ -167,7 +167,20 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 67,
+              "defenderTag": "#YP08PCYYL"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 68,
+              "defenderTag": "#2RC0PRRGR"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
