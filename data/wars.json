@@ -10,8 +10,8 @@
       "opponent": {
         "name": "ابناء الجزائر",
         "tag": "#2G0VVC8GQ",
-        "stars": 61,
-        "destructionPercentage": 83.24,
+        "stars": 64,
+        "destructionPercentage": 87.24,
         "members": [
           {
             "tag": "#YP08PCYYL",
@@ -735,7 +735,14 @@
               "defenderTag": "#PUQ9QGRC8"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#PUQ9QGRC8",
+              "attackerMapPosition": 10
+            }
+          ],
           "missedAttacks": 0
         }
       ]
