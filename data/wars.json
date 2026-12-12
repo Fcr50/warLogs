@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 41,
-        "destructionPercentage": 39.485714,
+        "stars": 42,
+        "destructionPercentage": 42.085712,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 38,
-        "destructionPercentage": 36.685715
+        "stars": 41,
+        "destructionPercentage": 39.228573
       },
       "sixHourNonAttackers": [
         {
@@ -183,11 +183,6 @@
         {
           "tag": "#2QP9JGYVG",
           "name": "RickGrimes",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8YJYY92GC",
-          "name": "RussiaN",
           "townhallLevel": 19
         },
         {
@@ -301,7 +296,14 @@
           "townhallLevel": 19,
           "mapPosition": 19,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 1,
+              "destructionPercentage": 91,
+              "attackerTag": "#L9R0UJGYC",
+              "attackerMapPosition": 26
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -396,7 +398,20 @@
           "name": "RussiaN",
           "townhallLevel": 19,
           "mapPosition": 24,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 73,
+              "order": 39,
+              "defenderTag": "#20LRUYC02"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 41,
+              "defenderTag": "#9YPJ0G8P"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
