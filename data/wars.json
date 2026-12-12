@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 33,
-        "destructionPercentage": 31.428572,
+        "stars": 38,
+        "destructionPercentage": 36.62857,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 28,
-        "destructionPercentage": 27.914286
+        "stars": 35,
+        "destructionPercentage": 33.82857
       },
       "sixHourNonAttackers": [
         {
@@ -251,11 +251,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#GGVCRYP8P",
-          "name": "gui",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#P9C0LVLU2",
           "name": "VINGADOR⚡",
           "townhallLevel": 19
@@ -263,11 +258,6 @@
         {
           "tag": "#YPVQVU982",
           "name": "亗 ＨＡＤＥＳ_０７ 亗",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LYJG0L8G",
-          "name": "GLADIADOR!!!",
           "townhallLevel": 19
         },
         {
@@ -535,7 +525,14 @@
               "defenderTag": "#QQRVRPRJC"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LP2JULRYL",
+              "attackerMapPosition": 8
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -578,7 +575,14 @@
           "townhallLevel": 19,
           "mapPosition": 7,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 82,
+              "attackerTag": "#LP2JULRYL",
+              "attackerMapPosition": 8
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -679,6 +683,12 @@
               "destructionPercentage": 100,
               "order": 31,
               "defenderTag": "#JVV00GQY"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 32,
+              "defenderTag": "#9PYLJGPQC"
             }
           ],
           "defensesReceived": [
@@ -696,7 +706,14 @@
           "name": "gui",
           "townhallLevel": 19,
           "mapPosition": 13,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 33,
+              "defenderTag": "#QUC8VQGCL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -755,7 +772,14 @@
           "name": "GLADIADOR!!!",
           "townhallLevel": 19,
           "mapPosition": 26,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 36,
+              "defenderTag": "#L9R0UJGYC"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
