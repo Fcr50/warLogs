@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 4,
-        "destructionPercentage": 5.4857144,
+        "stars": 11,
+        "destructionPercentage": 11.342857,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 2,
-        "destructionPercentage": 2.2285714
+        "stars": 4,
+        "destructionPercentage": 4.6285715
       },
       "sixHourNonAttackers": [
         {
@@ -314,11 +314,6 @@
           "tag": "#GQU9Y0CQ8",
           "name": "Scok♤",
           "townhallLevel": 19
-        },
-        {
-          "tag": "#GGC0882P0",
-          "name": "Apollo",
-          "townhallLevel": 17
         },
         {
           "tag": "#QJVQVRPU",
@@ -507,7 +502,14 @@
           "townhallLevel": 19,
           "mapPosition": 22,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2GU8CG29C",
+              "attackerMapPosition": 30
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -561,7 +563,14 @@
           "townhallLevel": 19,
           "mapPosition": 3,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 97,
+              "attackerTag": "#QGGUGLRU",
+              "attackerMapPosition": 25
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -599,10 +608,22 @@
           "attacks": [],
           "defensesReceived": [
             {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#29JP00VUY",
+              "attackerMapPosition": 14
+            },
+            {
               "stars": 2,
               "destructionPercentage": 97,
               "attackerTag": "#QGGUGLRU",
               "attackerMapPosition": 25
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 96,
+              "attackerTag": "#JVV00GQY",
+              "attackerMapPosition": 4
             }
           ],
           "missedAttacks": 0
@@ -614,6 +635,12 @@
           "mapPosition": 2,
           "attacks": [],
           "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#29JP00VUY",
+              "attackerMapPosition": 14
+            },
             {
               "stars": 2,
               "destructionPercentage": 95,
@@ -646,7 +673,14 @@
           "name": "Apollo",
           "townhallLevel": 17,
           "mapPosition": 33,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 84,
+              "order": 4,
+              "defenderTag": "#9YPJ0G8P"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
