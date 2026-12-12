@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 25,
-        "destructionPercentage": 24.657143,
+        "stars": 28,
+        "destructionPercentage": 27.514286,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 12,
-        "destructionPercentage": 13.085714
+        "stars": 15,
+        "destructionPercentage": 15.942857
       },
       "sixHourNonAttackers": [
         {
@@ -213,11 +213,6 @@
         {
           "tag": "#QGQJGURCL",
           "name": "SAFONOV",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#GJ2LQVQJ",
-          "name": "Fer",
           "townhallLevel": 19
         },
         {
@@ -359,7 +354,14 @@
               "defenderTag": "#YP29JLU8"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Q00YYCGL9",
+              "attackerMapPosition": 31
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -500,7 +502,14 @@
           "name": "Fer",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 20,
+              "defenderTag": "#LP2JULRYL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
