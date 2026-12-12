@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 17,
-        "destructionPercentage": 16.685715
+        "stars": 28,
+        "destructionPercentage": 27.914286
       },
       "sixHourNonAttackers": [
         {
@@ -201,18 +201,8 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#G9Y2L9QJJ",
-          "name": "Micael",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#JCRQGG9P",
           "name": "Rodrigo-br",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QGQJGURCL",
-          "name": "SAFONOV",
           "townhallLevel": 19
         },
         {
@@ -256,18 +246,8 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#80LUCC9YV",
-          "name": "Lobo ®",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#29JQ2PCVL",
           "name": "¥vini¥",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#2QLC0JUP0",
-          "name": "MarlonM",
           "townhallLevel": 19
         },
         {
@@ -473,7 +453,20 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 27,
+              "defenderTag": "#2QUGGV90"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 30,
+              "defenderTag": "#QC20PRVVQ"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -505,7 +498,14 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 93,
+              "order": 29,
+              "defenderTag": "#9PYLJGPQC"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -635,7 +635,14 @@
           "name": "Lobo ®",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 72,
+              "order": 28,
+              "defenderTag": "#QC20PRVVQ"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -666,7 +673,14 @@
           "name": "MarlonM",
           "townhallLevel": 19,
           "mapPosition": 4,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 31,
+              "defenderTag": "#JVV00GQY"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
