@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 11,
-        "destructionPercentage": 11.342857,
+        "stars": 22,
+        "destructionPercentage": 21.8,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,15 +156,10 @@
         ]
       },
       "clan": {
-        "stars": 4,
-        "destructionPercentage": 4.6285715
+        "stars": 6,
+        "destructionPercentage": 7.3714285
       },
       "sixHourNonAttackers": [
-        {
-          "tag": "#8VCUUPPJP",
-          "name": "Satsugai",
-          "townhallLevel": 19
-        },
         {
           "tag": "#2PP8JPUJG",
           "name": "JGY - Brenaul",
@@ -332,7 +327,14 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 96,
+              "order": 10,
+              "defenderTag": "#QQRVRPRJC"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -466,7 +468,14 @@
           "townhallLevel": 19,
           "mapPosition": 5,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#PG9LQLGY",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -545,7 +554,14 @@
           "townhallLevel": 19,
           "mapPosition": 6,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 66,
+              "attackerTag": "#9QJQC9R8",
+              "attackerMapPosition": 15
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -588,7 +604,14 @@
           "townhallLevel": 19,
           "mapPosition": 4,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#PG9LQLGY",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -690,7 +713,14 @@
           "townhallLevel": 19,
           "mapPosition": 16,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2GU8CG29C",
+              "attackerMapPosition": 30
+            }
+          ],
           "missedAttacks": 0
         },
         {
