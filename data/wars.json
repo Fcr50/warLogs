@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 38,
-        "destructionPercentage": 36.62857,
+        "stars": 41,
+        "destructionPercentage": 39.485714,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 35,
-        "destructionPercentage": 33.82857
+        "stars": 38,
+        "destructionPercentage": 36.685715
       },
       "sixHourNonAttackers": [
         {
@@ -266,11 +266,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#LQV82JC8G",
           "name": "Vermelol",
           "townhallLevel": 19
@@ -290,7 +285,14 @@
               "defenderTag": "#QQRVRPRJC"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#L9R0UJGYC",
+              "attackerMapPosition": 26
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -813,7 +815,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 16,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 38,
+              "defenderTag": "#P29Q98V80"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
