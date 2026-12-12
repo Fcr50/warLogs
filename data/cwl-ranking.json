@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:10:26.217Z",
+  "generatedAt": "2026-12-12T03:25:23.092Z",
   "totalWars": 25,
   "liveWar": {
     "opponentName": "ابناء الجزائر",
@@ -35,6 +35,42 @@
         "avgPositionDiff": -2.4473684210526314,
         "hasAnyDefense": true,
         "hadTh17": true,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
+    {
+      "player": {
+        "tag": "#VQYCURG0",
+        "name": "Edberg",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 1.918205092194777,
+        "rawScore": 1.918205092194777,
+        "confidence": 1,
+        "tier": "A",
+        "attackScore": 3.3056689319607555,
+        "defenseScore": 0.11001656308503896,
+        "reliability": 0.728,
+        "formScore": 0,
+        "warsInRoster": 13,
+        "attacksUsed": 26,
+        "attacksAvailable": 26,
+        "avgDestruction": 96.03846153846153,
+        "totalAttacks": 26,
+        "totalStars": 72,
+        "count3Stars": 21,
+        "avgStars": 2.769230769230769,
+        "threeStarRate": 0.8076923076923077,
+        "totalMissed": 0,
+        "avgPositionDiff": -5.346153846153846,
+        "hasAnyDefense": true,
+        "hadTh17": false,
         "weights": {
           "attack": 0.42,
           "defense": 0.25,
@@ -246,7 +282,7 @@
       "totalAttacks": 59,
       "warsInRoster": 35,
       "totalMissed": 5,
-      "rank": 30,
+      "rank": 31,
       "prevRank": 30,
       "normalizedScore": 34.5
     },
@@ -388,7 +424,7 @@
       "totalAttacks": 27,
       "warsInRoster": 20,
       "totalMissed": 8,
-      "rank": 31,
+      "rank": 32,
       "prevRank": 31,
       "normalizedScore": 31.03
     },
@@ -400,7 +436,7 @@
       "totalAttacks": 35,
       "warsInRoster": 19,
       "totalMissed": 1,
-      "rank": 23,
+      "rank": 24,
       "prevRank": 23,
       "normalizedScore": 54.55
     },
@@ -446,7 +482,7 @@
       "totalAttacks": 36,
       "warsInRoster": 23,
       "totalMissed": 5,
-      "rank": 24,
+      "rank": 25,
       "prevRank": 24,
       "normalizedScore": 47.31
     },
@@ -490,7 +526,7 @@
       "totalAttacks": 4,
       "warsInRoster": 3,
       "totalMissed": 0,
-      "rank": 32,
+      "rank": 33,
       "prevRank": 32,
       "normalizedScore": 22.73
     },
@@ -514,7 +550,7 @@
       "totalAttacks": 85,
       "warsInRoster": 44,
       "totalMissed": 1,
-      "rank": 25,
+      "rank": 26,
       "prevRank": 25,
       "normalizedScore": 46.52
     },
@@ -536,7 +572,7 @@
       "totalAttacks": 10,
       "warsInRoster": 6,
       "totalMissed": 2,
-      "rank": 33,
+      "rank": 34,
       "prevRank": 33,
       "normalizedScore": 17.73
     },
@@ -558,7 +594,7 @@
       "totalAttacks": 56,
       "warsInRoster": 36,
       "totalMissed": 5,
-      "rank": 26,
+      "rank": 27,
       "prevRank": 26,
       "normalizedScore": 41.94
     },
@@ -570,7 +606,7 @@
       "totalAttacks": 10,
       "warsInRoster": 8,
       "totalMissed": 4,
-      "rank": 35,
+      "rank": 36,
       "prevRank": 35,
       "normalizedScore": 11.25
     },
@@ -587,16 +623,27 @@
       "normalizedScore": 60.17
     },
     "#VPPQ8VLV": {
-      "tier": "B",
+      "tier": "C",
       "score": 1.2372695236968227,
       "avgStars": 2.375,
       "totalStars": 114,
       "totalAttacks": 48,
       "warsInRoster": 29,
       "totalMissed": 7,
-      "rank": 29,
+      "rank": 30,
       "prevRank": 29,
       "normalizedScore": 35.35
+    },
+    "#VQYCURG0": {
+      "tier": "B",
+      "score": 1.918205092194777,
+      "avgStars": 2.769230769230769,
+      "totalStars": 72,
+      "totalAttacks": 26,
+      "warsInRoster": 13,
+      "totalMissed": 0,
+      "rank": 23,
+      "normalizedScore": 54.81
     },
     "#QRJG880R0": {
       "tier": "B",
@@ -606,7 +653,7 @@
       "totalAttacks": 22,
       "warsInRoster": 12,
       "totalMissed": 2,
-      "rank": 28,
+      "rank": 29,
       "prevRank": 28,
       "normalizedScore": 39.5
     },
@@ -618,7 +665,7 @@
       "totalAttacks": 7,
       "warsInRoster": 6,
       "totalMissed": 5,
-      "rank": 27,
+      "rank": 28,
       "prevRank": 27,
       "normalizedScore": 40.33
     },
@@ -640,7 +687,7 @@
       "totalAttacks": 4,
       "warsInRoster": 2,
       "totalMissed": 0,
-      "rank": 34,
+      "rank": 35,
       "prevRank": 34,
       "normalizedScore": 12.68
     },
@@ -652,7 +699,7 @@
       "totalAttacks": 1,
       "warsInRoster": 2,
       "totalMissed": 3,
-      "rank": 36,
+      "rank": 37,
       "prevRank": 36,
       "normalizedScore": -8.96
     }
