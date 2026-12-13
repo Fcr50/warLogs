@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 99,
-        "destructionPercentage": 94.28571,
+        "stars": 102,
+        "destructionPercentage": 97.14286,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -705,7 +705,14 @@
               "defenderTag": "#L22P8VQV"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2VL0GLVY",
+              "attackerMapPosition": 6
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -777,6 +784,12 @@
               "destructionPercentage": 93,
               "order": 92,
               "defenderTag": "#Y8RUUCLQ"
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 97,
+              "order": 93,
+              "defenderTag": "#2GU8CG29C"
             }
           ],
           "defensesReceived": [
@@ -1047,6 +1060,12 @@
               "destructionPercentage": 100,
               "order": 36,
               "defenderTag": "#L9R0UJGYC"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 94,
+              "defenderTag": "#YLQY8RLR"
             }
           ],
           "defensesReceived": [
