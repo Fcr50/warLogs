@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 102,
-        "destructionPercentage": 97.14286,
+        "stars": 105,
+        "destructionPercentage": 100,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -1015,6 +1015,12 @@
             {
               "stars": 3,
               "destructionPercentage": 100,
+              "attackerTag": "#QUC8VQGCL",
+              "attackerMapPosition": 13
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
               "attackerTag": "#29JP00VUY",
               "attackerMapPosition": 14
             },
@@ -1038,7 +1044,14 @@
           "name": "亗 ＨＡＤＥＳ_０７ 亗",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 99,
+              "order": 100,
+              "defenderTag": "#YLQY8RLR"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -1095,6 +1108,12 @@
               "destructionPercentage": 100,
               "order": 97,
               "defenderTag": "#YLQY8RLR"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 98,
+              "defenderTag": "#QC20PRVVQ"
             }
           ],
           "defensesReceived": [
@@ -1132,7 +1151,14 @@
               "defenderTag": "#2GU8CG29C"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QUC8VQGCL",
+              "attackerMapPosition": 13
+            }
+          ],
           "missedAttacks": 0
         },
         {
