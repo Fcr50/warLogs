@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Fuoco e fiamme",
         "tag": "#28JQ2J09L",
-        "stars": 88,
-        "destructionPercentage": 85.57143,
+        "stars": 93,
+        "destructionPercentage": 88.57143,
         "members": [
           {
             "tag": "#YP29JLU8",
@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 102,
-        "destructionPercentage": 97.14286
+        "stars": 105,
+        "destructionPercentage": 100
       },
       "sixHourNonAttackers": [
         {
@@ -408,7 +408,14 @@
           "townhallLevel": 19,
           "mapPosition": 32,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#20LRUYC02",
+              "attackerMapPosition": 24
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -705,6 +712,12 @@
               "destructionPercentage": 100,
               "order": 85,
               "defenderTag": "#QV089C88Q"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 86,
+              "defenderTag": "#GV0JJ9JCP"
             }
           ],
           "defensesReceived": [
@@ -934,6 +947,12 @@
               "destructionPercentage": 100,
               "order": 33,
               "defenderTag": "#QUC8VQGCL"
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 97,
+              "order": 88,
+              "defenderTag": "#YLQY8RLR"
             }
           ],
           "defensesReceived": [
@@ -1031,6 +1050,12 @@
               "destructionPercentage": 95,
               "attackerTag": "#QV089C88Q",
               "attackerMapPosition": 34
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#20LRUYC02",
+              "attackerMapPosition": 24
             }
           ],
           "missedAttacks": 0
