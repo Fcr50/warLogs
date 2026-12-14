@@ -3,10 +3,10 @@
     {
       "endTime": "20261215T212702.000Z",
       "startTime": "2026-12-14T21:27:02.000Z",
-      "state": "preparation",
+      "state": "inWar",
       "result": "inProgress",
       "teamSize": 30,
-      "absencesRecorded": false,
+      "absencesRecorded": true,
       "opponent": {
         "name": "Sternendiebe",
         "tag": "#9GC9C2LG",
@@ -136,17 +136,160 @@
         ]
       },
       "clan": {
-        "stars": 0,
-        "destructionPercentage": 0
+        "stars": 9,
+        "destructionPercentage": 10
       },
-      "sixHourNonAttackers": null,
+      "sixHourNonAttackers": [
+        {
+          "tag": "#2PP8JPUJG",
+          "name": "JGY - Brenaul",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#QQC8P9C9R",
+          "name": "Gs.prieto",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#LVPLJVLVG",
+          "name": "zoldyck",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#QRJG880R0",
+          "name": "FullOn",
+          "townhallLevel": 18
+        },
+        {
+          "tag": "#2QL0VR9GU",
+          "name": "Marcola",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#8YJYY92GC",
+          "name": "RussiaN",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#LRVCV2UP",
+          "name": "-Bonb-",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#8CJ8YJY0P",
+          "name": "ChrolloLucilfer",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#2GP2JUU2",
+          "name": "Gustavo Lázaro",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#LQQRGJ8VU",
+          "name": "i-Vinni",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#JCRQGG9P",
+          "name": "Rodrigo-br",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#QGQJGURCL",
+          "name": "SAFONOV",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#GJ2LQVQJ",
+          "name": "Fer",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#L8RG2PV0G",
+          "name": "joaoaoaoao",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#GRLPU9R9",
+          "name": "Eder",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#PLU2VCLG",
+          "name": "Phoenix",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#VPPQ8VLV",
+          "name": "GABRIEL LOBATO",
+          "townhallLevel": 18
+        },
+        {
+          "tag": "#L8JCP0CQQ",
+          "name": "XEN Brenaul",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#29LP0VJV0",
+          "name": "Warlord Raivon",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#29JQ2PCVL",
+          "name": "¥vini¥",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#2QLC0JUP0",
+          "name": "MarlonM",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#GGVCRYP8P",
+          "name": "gui",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#P9C0LVLU2",
+          "name": "VINGADOR⚡",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#YPVQVU982",
+          "name": "亗 ＨＡＤＥＳ_０７ 亗",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#LYJG0L8G",
+          "name": "GLADIADOR!!!",
+          "townhallLevel": 19
+        },
+        {
+          "tag": "#GGC0882P0",
+          "name": "Apollo",
+          "townhallLevel": 17
+        },
+        {
+          "tag": "#QJVQVRPU",
+          "name": "Frnnn",
+          "townhallLevel": 19
+        }
+      ],
       "members": [
         {
           "tag": "#8VCUUPPJP",
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 9,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 2,
+              "defenderTag": "#9QCGVYGC"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -245,7 +388,14 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 3,
+              "defenderTag": "#Y98LYVPL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -290,7 +440,14 @@
           "name": "Victor Daniel",
           "townhallLevel": 18,
           "mapPosition": 29,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 1,
+              "defenderTag": "#2P98QL8QG"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
