@@ -136,18 +136,13 @@
         ]
       },
       "clan": {
-        "stars": 24,
-        "destructionPercentage": 26.666666
+        "stars": 30,
+        "destructionPercentage": 33.333332
       },
       "sixHourNonAttackers": [
         {
           "tag": "#2PP8JPUJG",
           "name": "JGY - Brenaul",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LVPLJVLVG",
-          "name": "zoldyck",
           "townhallLevel": 19
         },
         {
@@ -241,11 +236,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#GGC0882P0",
-          "name": "Apollo",
-          "townhallLevel": 17
-        },
-        {
           "tag": "#QJVQVRPU",
           "name": "Frnnn",
           "townhallLevel": 19
@@ -298,7 +288,14 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 23,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 12,
+              "defenderTag": "#YRRCUY90U"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -577,7 +574,14 @@
           "name": "Apollo",
           "townhallLevel": 17,
           "mapPosition": 30,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 13,
+              "defenderTag": "#G00JPQRP0"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
