@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:40:26.171Z",
+  "generatedAt": "2026-12-15T17:55:25.655Z",
   "totalWars": 25,
   "liveWar": {
     "opponentName": "Sternendiebe",
@@ -81,42 +81,6 @@
     },
     {
       "player": {
-        "tag": "#VPPQ8VLV",
-        "name": "GABRIEL LOBATO",
-        "townhallLevel": 18
-      },
-      "data": {
-        "score": 1.8909949871938672,
-        "rawScore": 1.8909949871938672,
-        "confidence": 1,
-        "tier": "C",
-        "attackScore": 2.2093970543856623,
-        "defenseScore": 0.5477081915252021,
-        "reliability": 0.7661176470588236,
-        "formScore": 2.975,
-        "warsInRoster": 30,
-        "attacksUsed": 50,
-        "attacksAvailable": 60,
-        "avgDestruction": 95.42,
-        "totalAttacks": 50,
-        "totalStars": 119,
-        "count3Stars": 25,
-        "avgStars": 2.38,
-        "threeStarRate": 0.5,
-        "totalMissed": 6,
-        "avgPositionDiff": -0.92,
-        "hasAnyDefense": true,
-        "hadTh17": false,
-        "weights": {
-          "attack": 0.42,
-          "defense": 0.25,
-          "reliability": 0.23,
-          "form": 0.1
-        }
-      }
-    },
-    {
-      "player": {
         "tag": "#QRJG880R0",
         "name": "FullOn",
         "townhallLevel": 18
@@ -141,6 +105,42 @@
         "threeStarRate": 0.52,
         "totalMissed": 2,
         "avgPositionDiff": -8.12,
+        "hasAnyDefense": true,
+        "hadTh17": false,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
+    {
+      "player": {
+        "tag": "#VPPQ8VLV",
+        "name": "GABRIEL LOBATO",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 1.79115238622693,
+        "rawScore": 1.79115238622693,
+        "confidence": 1,
+        "tier": "C",
+        "attackScore": 2.2093970543856623,
+        "defenseScore": 0.1483377876574544,
+        "reliability": 0.7661176470588236,
+        "formScore": 2.975,
+        "warsInRoster": 30,
+        "attacksUsed": 50,
+        "attacksAvailable": 60,
+        "avgDestruction": 95.42,
+        "totalAttacks": 50,
+        "totalStars": 119,
+        "count3Stars": 25,
+        "avgStars": 2.38,
+        "threeStarRate": 0.5,
+        "totalMissed": 6,
+        "avgPositionDiff": -0.92,
         "hasAnyDefense": true,
         "hadTh17": false,
         "weights": {
@@ -538,7 +538,7 @@
       "totalAttacks": 38,
       "warsInRoster": 24,
       "totalMissed": 5,
-      "rank": 29,
+      "rank": 28,
       "prevRank": 29,
       "normalizedScore": 51.62
     },
@@ -582,7 +582,7 @@
       "totalAttacks": 87,
       "warsInRoster": 45,
       "totalMissed": 1,
-      "rank": 28,
+      "rank": 27,
       "prevRank": 28,
       "normalizedScore": 52.16
     },
@@ -700,15 +700,15 @@
     },
     "#VPPQ8VLV": {
       "tier": "B",
-      "score": 1.8909949871938672,
+      "score": 1.79115238622693,
       "avgStars": 2.38,
       "totalStars": 119,
       "totalAttacks": 50,
       "warsInRoster": 30,
       "totalMissed": 6,
-      "rank": 26,
+      "rank": 29,
       "prevRank": 26,
-      "normalizedScore": 54.03
+      "normalizedScore": 51.18
     },
     "#QRJG880R0": {
       "tier": "B",
@@ -718,7 +718,7 @@
       "totalAttacks": 25,
       "warsInRoster": 14,
       "totalMissed": 2,
-      "rank": 27,
+      "rank": 26,
       "prevRank": 27,
       "normalizedScore": 52.82
     },
