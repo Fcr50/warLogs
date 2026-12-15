@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Sternendiebe",
         "tag": "#9GC9C2LG",
-        "stars": 79,
-        "destructionPercentage": 89.4,
+        "stars": 88,
+        "destructionPercentage": 97.53333,
         "members": [
           {
             "tag": "#9QCGVYGC",
@@ -295,7 +295,14 @@
               "defenderTag": "#2JR2VJP2"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2PUVVRYCL",
+              "attackerMapPosition": 18
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -385,7 +392,14 @@
           "townhallLevel": 19,
           "mapPosition": 25,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2JR2VJP2",
+              "attackerMapPosition": 1
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -473,6 +487,18 @@
           ],
           "defensesReceived": [
             {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2JR2VJP2",
+              "attackerMapPosition": 1
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 84,
+              "attackerTag": "#Y98LYVPL",
+              "attackerMapPosition": 12
+            },
+            {
               "stars": 2,
               "destructionPercentage": 95,
               "attackerTag": "#Q0CGPJ0R",
@@ -521,7 +547,14 @@
           "name": "Rodrigo-br",
           "townhallLevel": 19,
           "mapPosition": 21,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 66,
+              "order": 87,
+              "defenderTag": "#UVGPVQP"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -819,6 +852,12 @@
           ],
           "defensesReceived": [
             {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Y98LYVPL",
+              "attackerMapPosition": 12
+            },
+            {
               "stars": 2,
               "destructionPercentage": 78,
               "attackerTag": "#PV98RLU",
@@ -963,6 +1002,12 @@
             }
           ],
           "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2PUVVRYCL",
+              "attackerMapPosition": 18
+            },
             {
               "stars": 2,
               "destructionPercentage": 83,
