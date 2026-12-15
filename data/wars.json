@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Sternendiebe",
         "tag": "#9GC9C2LG",
-        "stars": 8,
-        "destructionPercentage": 8.6,
+        "stars": 14,
+        "destructionPercentage": 15.266666,
         "members": [
           {
             "tag": "#9QCGVYGC",
@@ -387,7 +387,14 @@
               "defenderTag": "#2LGPG089"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2LGPG089",
+              "attackerMapPosition": 5
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -409,7 +416,14 @@
               "defenderTag": "#UVGPVQP"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2LGPG089",
+              "attackerMapPosition": 5
+            }
+          ],
           "missedAttacks": 0
         },
         {
