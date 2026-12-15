@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 42,
-        "destructionPercentage": 46.666668
+        "stars": 44,
+        "destructionPercentage": 49.633335
       },
       "sixHourNonAttackers": [
         {
@@ -218,11 +218,6 @@
         {
           "tag": "#LYJG0L8G",
           "name": "GLADIADOR!!!",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
           "townhallLevel": 19
         }
       ],
@@ -623,7 +618,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 15,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 89,
+              "order": 20,
+              "defenderTag": "#2C0GQU0R9"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         }
