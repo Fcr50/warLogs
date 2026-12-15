@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Sternendiebe",
         "tag": "#9GC9C2LG",
-        "stars": 33,
-        "destructionPercentage": 37.833332,
+        "stars": 36,
+        "destructionPercentage": 41.166668,
         "members": [
           {
             "tag": "#9QCGVYGC",
@@ -300,7 +300,14 @@
           "townhallLevel": 19,
           "mapPosition": 10,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2JUL0RVR2",
+              "attackerMapPosition": 10
+            }
+          ],
           "missedAttacks": 0
         },
         {
