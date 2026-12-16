@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 28,
-        "destructionPercentage": 32.466667
+        "stars": 34,
+        "destructionPercentage": 39.133335
       },
       "sixHourNonAttackers": [
         {
@@ -176,11 +176,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#G9Y2L9QJJ",
-          "name": "Micael",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#L8RG2PV0G",
           "name": "joaoaoaoao",
           "townhallLevel": 19
@@ -213,11 +208,6 @@
         {
           "tag": "#GGVCRYP8P",
           "name": "gui",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#P9C0LVLU2",
-          "name": "VINGADOR⚡",
           "townhallLevel": 19
         },
         {
@@ -402,7 +392,14 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 21,
+              "defenderTag": "#2PV09LG9C"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -603,7 +600,14 @@
           "name": "VINGADOR⚡",
           "townhallLevel": 19,
           "mapPosition": 1,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 22,
+              "defenderTag": "#9YGLQPCU0"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 1,
