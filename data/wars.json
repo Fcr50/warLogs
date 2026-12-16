@@ -10,8 +10,8 @@
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
-        "stars": 10,
-        "destructionPercentage": 14.533334,
+        "stars": 13,
+        "destructionPercentage": 18.033333,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -136,15 +136,10 @@
         ]
       },
       "clan": {
-        "stars": 24,
-        "destructionPercentage": 26.666666
+        "stars": 28,
+        "destructionPercentage": 32.466667
       },
       "sixHourNonAttackers": [
-        {
-          "tag": "#LGQYP2JPV",
-          "name": "pedro brito",
-          "townhallLevel": 19
-        },
         {
           "tag": "#LVPLJVLVG",
           "name": "zoldyck",
@@ -216,11 +211,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#2QLC0JUP0",
-          "name": "MarlonM",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#GGVCRYP8P",
           "name": "gui",
           "townhallLevel": 19
@@ -280,8 +270,22 @@
           "name": "pedro brito",
           "townhallLevel": 19,
           "mapPosition": 28,
-          "attacks": [],
-          "defensesReceived": [],
+          "attacks": [
+            {
+              "stars": 1,
+              "destructionPercentage": 74,
+              "order": 15,
+              "defenderTag": "#2R00LY9U"
+            }
+          ],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2R00LY9U",
+              "attackerMapPosition": 28
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -529,6 +533,12 @@
               "destructionPercentage": 92,
               "attackerTag": "#2PV09LG9C",
               "attackerMapPosition": 12
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 97,
+              "attackerTag": "#2R00LY9U",
+              "attackerMapPosition": 28
             }
           ],
           "missedAttacks": 0
@@ -554,7 +564,14 @@
           "name": "MarlonM",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 16,
+              "defenderTag": "#8YLGUC98"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
