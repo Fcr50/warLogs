@@ -10,8 +10,8 @@
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
-        "stars": 4,
-        "destructionPercentage": 5.9,
+        "stars": 7,
+        "destructionPercentage": 9.233334,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 9,
-        "destructionPercentage": 10
+        "stars": 14,
+        "destructionPercentage": 16.133333
       },
       "sixHourNonAttackers": [
         {
@@ -206,11 +206,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#URR0QLV",
-          "name": "Victor Daniel",
-          "townhallLevel": 18
-        },
-        {
           "tag": "#GRLPU9R9",
           "name": "Eder",
           "townhallLevel": 19
@@ -224,11 +219,6 @@
           "tag": "#VPPQ8VLV",
           "name": "GABRIEL LOBATO",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#29LP0VJV0",
-          "name": "Warlord Raivon",
-          "townhallLevel": 19
         },
         {
           "tag": "#20CY00CU9",
@@ -290,7 +280,14 @@
               "defenderTag": "#9PQL9CLRP"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2GJ89QUGR",
+              "attackerMapPosition": 15
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -438,7 +435,14 @@
           "name": "Victor Daniel",
           "townhallLevel": 18,
           "mapPosition": 27,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 8,
+              "defenderTag": "#QC9J822QV"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -474,7 +478,14 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 84,
+              "order": 7,
+              "defenderTag": "#PL0QLG8YP"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
