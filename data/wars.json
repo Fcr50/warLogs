@@ -10,8 +10,8 @@
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
-        "stars": 7,
-        "destructionPercentage": 9.233334,
+        "stars": 10,
+        "destructionPercentage": 14.533334,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -136,18 +136,13 @@
         ]
       },
       "clan": {
-        "stars": 14,
-        "destructionPercentage": 16.133333
+        "stars": 24,
+        "destructionPercentage": 26.666666
       },
       "sixHourNonAttackers": [
         {
           "tag": "#LGQYP2JPV",
           "name": "pedro brito",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QQC8P9C9R",
-          "name": "Gs.prieto",
           "townhallLevel": 19
         },
         {
@@ -181,11 +176,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#2GP2JUU2",
-          "name": "Gustavo Lázaro",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#LQQRGJ8VU",
           "name": "i-Vinni",
           "townhallLevel": 19
@@ -193,11 +183,6 @@
         {
           "tag": "#G9Y2L9QJJ",
           "name": "Micael",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QGQJGURCL",
-          "name": "SAFONOV",
           "townhallLevel": 19
         },
         {
@@ -304,7 +289,14 @@
           "name": "Gs.prieto",
           "townhallLevel": 19,
           "mapPosition": 17,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 14,
+              "defenderTag": "#2YRU98900"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -367,7 +359,14 @@
           "name": "Gustavo Lázaro",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 10,
+              "defenderTag": "#8288PGGYQ"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
@@ -401,7 +400,14 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 7,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 11,
+              "defenderTag": "#809VU20VU"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -416,6 +422,12 @@
               "destructionPercentage": 100,
               "order": 5,
               "defenderTag": "#9P0PRQRJ"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 9,
+              "defenderTag": "#PL0QLG8YP"
             }
           ],
           "defensesReceived": [],
@@ -495,7 +507,14 @@
           "townhallLevel": 19,
           "mapPosition": 19,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 78,
+              "attackerTag": "#2YRU98900",
+              "attackerMapPosition": 17
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -554,7 +573,14 @@
           "townhallLevel": 19,
           "mapPosition": 1,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 1,
+              "destructionPercentage": 81,
+              "attackerTag": "#8YLGUC98",
+              "attackerMapPosition": 2
+            }
+          ],
           "missedAttacks": 0
         },
         {
