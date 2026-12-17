@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 60,
-        "destructionPercentage": 66.666664
+        "stars": 63,
+        "destructionPercentage": 70
       },
       "sixHourNonAttackers": [
         {
@@ -184,11 +184,6 @@
           "tag": "#GGC0882P0",
           "name": "Apollo",
           "townhallLevel": 17
-        },
-        {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
-          "townhallLevel": 19
         }
       ],
       "members": [
@@ -703,7 +698,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 15,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 37,
+              "defenderTag": "#2GJ89QUGR"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         }
