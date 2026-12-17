@@ -10,8 +10,8 @@
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
-        "stars": 19,
-        "destructionPercentage": 24.7,
+        "stars": 23,
+        "destructionPercentage": 28.533333,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -136,15 +136,10 @@
         ]
       },
       "clan": {
-        "stars": 51,
-        "destructionPercentage": 56.666668
+        "stars": 60,
+        "destructionPercentage": 66.666664
       },
       "sixHourNonAttackers": [
-        {
-          "tag": "#8YJYY92GC",
-          "name": "RussiaN",
-          "townhallLevel": 19
-        },
         {
           "tag": "#LRVCV2UP",
           "name": "-Bonb-",
@@ -166,11 +161,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#GRLPU9R9",
-          "name": "Eder",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#VPPQ8VLV",
           "name": "GABRIEL LOBATO",
           "townhallLevel": 18
@@ -178,11 +168,6 @@
         {
           "tag": "#20CY00CU9",
           "name": "-Bonb- ||",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#80LUCC9YV",
-          "name": "Lobo ®",
           "townhallLevel": 19
         },
         {
@@ -329,7 +314,14 @@
           "name": "RussiaN",
           "townhallLevel": 19,
           "mapPosition": 21,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 35,
+              "defenderTag": "#G0LYG8YU"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -376,6 +368,12 @@
               "destructionPercentage": 85,
               "attackerTag": "#82PJLQ2VY",
               "attackerMapPosition": 3
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#8YLGUC98",
+              "attackerMapPosition": 2
             }
           ],
           "missedAttacks": 0
@@ -480,7 +478,14 @@
           "name": "Eder",
           "townhallLevel": 19,
           "mapPosition": 20,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 1,
+              "destructionPercentage": 93,
+              "order": 31,
+              "defenderTag": "#LU0VQLC"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -526,6 +531,12 @@
               "destructionPercentage": 84,
               "order": 7,
               "defenderTag": "#PL0QLG8YP"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 33,
+              "defenderTag": "#LU0VQLC"
             }
           ],
           "defensesReceived": [],
@@ -552,7 +563,14 @@
           "name": "Lobo ®",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 32,
+              "defenderTag": "#82PJLQ2VY"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
@@ -565,6 +583,12 @@
               "destructionPercentage": 97,
               "attackerTag": "#2R00LY9U",
               "attackerMapPosition": 28
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 78,
+              "attackerTag": "#LQ0UQCCLR",
+              "attackerMapPosition": 22
             }
           ],
           "missedAttacks": 0
@@ -598,7 +622,14 @@
               "defenderTag": "#8YLGUC98"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LQ0UQCCLR",
+              "attackerMapPosition": 22
+            }
+          ],
           "missedAttacks": 0
         },
         {
