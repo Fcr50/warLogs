@@ -10,8 +10,8 @@
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
-        "stars": 26,
-        "destructionPercentage": 31.866667,
+        "stars": 30,
+        "destructionPercentage": 35.633335,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -682,7 +682,14 @@
               "defenderTag": "#C8UUC9J2"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#C8UUC9J2",
+              "attackerMapPosition": 13
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -699,6 +706,12 @@
             }
           ],
           "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 94,
+              "attackerTag": "#8YGQUJUQP",
+              "attackerMapPosition": 5
+            },
             {
               "stars": 1,
               "destructionPercentage": 81,
