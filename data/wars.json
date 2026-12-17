@@ -136,15 +136,10 @@
         ]
       },
       "clan": {
-        "stars": 48,
-        "destructionPercentage": 53.333332
+        "stars": 51,
+        "destructionPercentage": 56.666668
       },
       "sixHourNonAttackers": [
-        {
-          "tag": "#QRJG880R0",
-          "name": "FullOn",
-          "townhallLevel": 18
-        },
         {
           "tag": "#8YJYY92GC",
           "name": "RussiaN",
@@ -295,7 +290,14 @@
           "name": "FullOn",
           "townhallLevel": 18,
           "mapPosition": 25,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 29,
+              "defenderTag": "#JRL90VUG"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
