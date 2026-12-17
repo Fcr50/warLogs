@@ -3,15 +3,15 @@
     {
       "endTime": "20261217T203850.000Z",
       "startTime": "2026-12-16T20:38:50.000Z",
-      "state": "inWar",
-      "result": "inProgress",
+      "state": "warEnded",
+      "result": "win",
       "teamSize": 30,
       "absencesRecorded": true,
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
         "stars": 88,
-        "destructionPercentage": 99,
+        "destructionPercentage": 99.066666,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -418,6 +418,12 @@
               "attackerMapPosition": 24
             },
             {
+              "stars": 2,
+              "destructionPercentage": 78,
+              "attackerTag": "#9P0PRQRJ",
+              "attackerMapPosition": 4
+            },
+            {
               "stars": 1,
               "destructionPercentage": 85,
               "attackerTag": "#R0YYGRYP",
@@ -436,7 +442,7 @@
               "attackerMapPosition": 7
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#8CJ8YJY0P",
@@ -570,7 +576,7 @@
               "attackerMapPosition": 6
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 1
         },
         {
           "tag": "#QGQJGURCL",
@@ -849,12 +855,18 @@
           "defensesReceived": [
             {
               "stars": 2,
+              "destructionPercentage": 80,
+              "attackerTag": "#9P0PRQRJ",
+              "attackerMapPosition": 4
+            },
+            {
+              "stars": 2,
               "destructionPercentage": 78,
               "attackerTag": "#2YRU98900",
               "attackerMapPosition": 17
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#80LUCC9YV",
@@ -895,7 +907,7 @@
               "attackerMapPosition": 1
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 1
         },
         {
           "tag": "#29JQ2PCVL",
@@ -1017,7 +1029,7 @@
               "attackerMapPosition": 14
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 1
         },
         {
           "tag": "#LYJG0L8G",
@@ -1062,7 +1074,7 @@
               "attackerMapPosition": 29
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#GGC0882P0",
