@@ -10,8 +10,8 @@
       "opponent": {
         "name": "$$$UKRAINE$$$",
         "tag": "#2YY8C02P",
-        "stars": 75,
-        "destructionPercentage": 90.566666,
+        "stars": 77,
+        "destructionPercentage": 92.833336,
         "members": [
           {
             "tag": "#C8UUC9J2",
@@ -373,7 +373,14 @@
           "townhallLevel": 19,
           "mapPosition": 24,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 68,
+              "attackerTag": "#P2J8G82VC",
+              "attackerMapPosition": 10
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -451,6 +458,12 @@
               "destructionPercentage": 100,
               "order": 60,
               "defenderTag": "#8CLRLQQJJ"
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 51,
+              "order": 81,
+              "defenderTag": "#9YGLQPCU0"
             }
           ],
           "defensesReceived": [
@@ -929,7 +942,20 @@
           "name": "Apollo",
           "townhallLevel": 17,
           "mapPosition": 29,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 70,
+              "order": 79,
+              "defenderTag": "#JRL90VUG"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 82,
+              "defenderTag": "#LRCJ2Y80R"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
