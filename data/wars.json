@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 0,
-        "destructionPercentage": 0
+        "stars": 3,
+        "destructionPercentage": 2.857143
       },
       "sixHourNonAttackers": [
         {
@@ -233,11 +233,6 @@
         {
           "tag": "#JCRQGG9P",
           "name": "Rodrigo-br",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QGQJGURCL",
-          "name": "SAFONOV",
           "townhallLevel": 19
         },
         {
@@ -477,7 +472,14 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 1,
+              "defenderTag": "#PYVVGLL9"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
