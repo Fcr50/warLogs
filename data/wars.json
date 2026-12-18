@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 3,
-        "destructionPercentage": 2.857143
+        "stars": 15,
+        "destructionPercentage": 14.285714
       },
       "sixHourNonAttackers": [
         {
@@ -206,11 +206,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#8YJYY92GC",
-          "name": "RussiaN",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#8CJ8YJY0P",
           "name": "ChrolloLucilfer",
           "townhallLevel": 19
@@ -223,11 +218,6 @@
         {
           "tag": "#LQQRGJ8VU",
           "name": "i-Vinni",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#G9Y2L9QJJ",
-          "name": "Micael",
           "townhallLevel": 19
         },
         {
@@ -261,11 +251,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#PLU2VCLG",
-          "name": "Phoenix",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#VPPQ8VLV",
           "name": "GABRIEL LOBATO",
           "townhallLevel": 18
@@ -283,11 +268,6 @@
         {
           "tag": "#80LUCC9YV",
           "name": "Lobo ®",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29JQ2PCVL",
-          "name": "¥vini¥",
           "townhallLevel": 19
         },
         {
@@ -418,7 +398,14 @@
           "name": "RussiaN",
           "townhallLevel": 19,
           "mapPosition": 23,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 6,
+              "defenderTag": "#Y2LGCJYQU"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -454,7 +441,14 @@
           "name": "Micael",
           "townhallLevel": 19,
           "mapPosition": 13,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 7,
+              "defenderTag": "#8CLCQVL02"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -533,7 +527,14 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 7,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 5,
+              "defenderTag": "#2Q8RJY29L"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -578,7 +579,14 @@
           "name": "¥vini¥",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "defenderTag": "#L2LU228LY"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
