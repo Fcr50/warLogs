@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 27,
-        "destructionPercentage": 25.714285
+        "stars": 33,
+        "destructionPercentage": 31.428572
       },
       "sixHourNonAttackers": [
         {
@@ -174,11 +174,6 @@
           "tag": "#20Y9UGVUJ",
           "name": "Uvogin",
           "townhallLevel": 15
-        },
-        {
-          "tag": "#QQC8P9C9R",
-          "name": "Gs.prieto",
-          "townhallLevel": 19
         },
         {
           "tag": "#LVPLJVLVG",
@@ -219,11 +214,6 @@
           "tag": "#Q88GQ820G",
           "name": "N A R A K A",
           "townhallLevel": 19
-        },
-        {
-          "tag": "#URR0QLV",
-          "name": "Victor Daniel",
-          "townhallLevel": 18
         },
         {
           "tag": "#GRLPU9R9",
@@ -347,7 +337,14 @@
           "name": "Gs.prieto",
           "townhallLevel": 19,
           "mapPosition": 18,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 19,
+              "defenderTag": "#YRCV82VY"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -531,7 +528,14 @@
           "name": "Victor Daniel",
           "townhallLevel": 18,
           "mapPosition": 30,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 18,
+              "defenderTag": "#2CUJURUU0"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
