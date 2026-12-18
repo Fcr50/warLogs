@@ -156,18 +156,13 @@
         ]
       },
       "clan": {
-        "stars": 33,
-        "destructionPercentage": 31.428572
+        "stars": 38,
+        "destructionPercentage": 36.857143
       },
       "sixHourNonAttackers": [
         {
           "tag": "#VCPY8PG0",
           "name": "LCdr",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8VCUUPPJP",
-          "name": "Satsugai",
           "townhallLevel": 19
         },
         {
@@ -246,11 +241,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#GGVCRYP8P",
-          "name": "gui",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#P9C0LVLU2",
           "name": "VINGADOR⚡",
           "townhallLevel": 19
@@ -296,7 +286,14 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 20,
+              "defenderTag": "#Y8V2P890"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -657,7 +654,14 @@
           "name": "gui",
           "townhallLevel": 19,
           "mapPosition": 12,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 90,
+              "order": 21,
+              "defenderTag": "#LYVVG92GL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
