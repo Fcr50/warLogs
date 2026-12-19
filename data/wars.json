@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Arab Legends",
         "tag": "#QLU8YQJ9",
-        "stars": 66,
-        "destructionPercentage": 63.857143,
+        "stars": 72,
+        "destructionPercentage": 69.57143,
         "members": [
           {
             "tag": "#ULYPVC8",
@@ -458,7 +458,14 @@
           "townhallLevel": 19,
           "mapPosition": 32,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QJ892G2CL",
+              "attackerMapPosition": 16
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -988,7 +995,20 @@
           "name": "Scok♤",
           "townhallLevel": 19,
           "mapPosition": 34,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 86,
+              "order": 71,
+              "defenderTag": "#Y2VV0JC9"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 72,
+              "defenderTag": "#8C9YU9QQP"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
@@ -1018,7 +1038,14 @@
               "defenderTag": "#YL9R9GC2Q"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QJ892G2CL",
+              "attackerMapPosition": 16
+            }
+          ],
           "missedAttacks": 0
         },
         {
