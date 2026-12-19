@@ -156,8 +156,8 @@
         ]
       },
       "clan": {
-        "stars": 54,
-        "destructionPercentage": 53.74286
+        "stars": 61,
+        "destructionPercentage": 59.74286
       },
       "sixHourNonAttackers": [
         {
@@ -377,7 +377,20 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 11,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 41,
+              "defenderTag": "#LRRQ0CUPR"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 42,
+              "defenderTag": "#LYVVG92GL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -809,7 +822,14 @@
           "name": "GLADIADOR!!!",
           "townhallLevel": 19,
           "mapPosition": 25,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 43,
+              "defenderTag": "#R0QG99V99"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
