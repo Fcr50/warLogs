@@ -10,8 +10,8 @@
       "opponent": {
         "name": "☆SANCAKTAR☆",
         "tag": "#GYVRQV0J",
-        "stars": 0,
-        "destructionPercentage": 0,
+        "stars": 4,
+        "destructionPercentage": 5.766667,
         "members": [
           {
             "tag": "#JLCGPC2J",
@@ -136,18 +136,13 @@
         ]
       },
       "clan": {
-        "stars": 9,
-        "destructionPercentage": 10
+        "stars": 18,
+        "destructionPercentage": 20
       },
       "sixHourNonAttackers": [
         {
           "tag": "#VCPY8PG0",
           "name": "LCdr",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8VCUUPPJP",
-          "name": "Satsugai",
           "townhallLevel": 19
         },
         {
@@ -226,18 +221,8 @@
           "townhallLevel": 18
         },
         {
-          "tag": "#29LP0VJV0",
-          "name": "Warlord Raivon",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#20CY00CU9",
           "name": "-Bonb- ||",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29JQ2PCVL",
-          "name": "¥vini¥",
           "townhallLevel": 19
         },
         {
@@ -291,7 +276,14 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 6,
+              "defenderTag": "#VY8URC92"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -301,7 +293,14 @@
           "townhallLevel": 19,
           "mapPosition": 29,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 86,
+              "attackerTag": "#8VURCPRQG",
+              "attackerMapPosition": 29
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -448,7 +447,14 @@
           "townhallLevel": 18,
           "mapPosition": 28,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 87,
+              "attackerTag": "#8VURCPRQG",
+              "attackerMapPosition": 29
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -483,7 +489,14 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 7,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "defenderTag": "#8PRJ908QY"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -501,7 +514,14 @@
           "name": "¥vini¥",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 5,
+              "defenderTag": "#PCL09Q9VV"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
