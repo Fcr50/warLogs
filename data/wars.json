@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 18,
-        "destructionPercentage": 20
+        "stars": 27,
+        "destructionPercentage": 30
       },
       "sixHourNonAttackers": [
         {
@@ -153,11 +153,6 @@
         {
           "tag": "#QQC8P9C9R",
           "name": "Gs.prieto",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LVPLJVLVG",
-          "name": "zoldyck",
           "townhallLevel": 19
         },
         {
@@ -201,11 +196,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#URR0QLV",
-          "name": "Victor Daniel",
-          "townhallLevel": 18
-        },
-        {
           "tag": "#GRLPU9R9",
           "name": "Eder",
           "townhallLevel": 19
@@ -223,11 +213,6 @@
         {
           "tag": "#20CY00CU9",
           "name": "-Bonb- ||",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#2QLC0JUP0",
-          "name": "MarlonM",
           "townhallLevel": 19
         },
         {
@@ -317,7 +302,14 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 25,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 13,
+              "defenderTag": "#LYL29JCQG"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -460,7 +452,14 @@
           "name": "Victor Daniel",
           "townhallLevel": 18,
           "mapPosition": 28,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 15,
+              "defenderTag": "#2P2RJQYRL"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
@@ -544,7 +543,14 @@
           "name": "MarlonM",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 14,
+              "defenderTag": "#222QV2L0P"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
