@@ -10,8 +10,8 @@
       "opponent": {
         "name": "☆SANCAKTAR☆",
         "tag": "#GYVRQV0J",
-        "stars": 40,
-        "destructionPercentage": 48.233334,
+        "stars": 42,
+        "destructionPercentage": 51.033333,
         "members": [
           {
             "tag": "#JLCGPC2J",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 33,
-        "destructionPercentage": 36.666668
+        "stars": 35,
+        "destructionPercentage": 39.4
       },
       "sixHourNonAttackers": [
         {
@@ -159,11 +159,6 @@
           "tag": "#QRJG880R0",
           "name": "FullOn",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#2QL0VR9GU",
-          "name": "Marcola",
-          "townhallLevel": 19
         },
         {
           "tag": "#LQQRGJ8VU",
@@ -331,7 +326,14 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 9,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 82,
+              "order": 28,
+              "defenderTag": "#202ULL9JJ"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -547,7 +549,14 @@
           "townhallLevel": 18,
           "mapPosition": 27,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 84,
+              "attackerTag": "#LYL29JCQG",
+              "attackerMapPosition": 25
+            }
+          ],
           "missedAttacks": 0
         },
         {
