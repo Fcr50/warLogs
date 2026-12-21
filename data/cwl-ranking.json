@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T15:40:44.939Z",
+  "generatedAt": "2026-12-21T15:55:30.359Z",
   "totalWars": 25,
   "liveWar": {
     "opponentName": "☆SANCAKTAR☆",
-    "totalAttacksDone": 46,
+    "totalAttacksDone": 48,
     "totalAttacksExpected": 60
   },
   "ranking": [
@@ -35,42 +35,6 @@
         "avgPositionDiff": -2.0625,
         "hasAnyDefense": true,
         "hadTh17": true,
-        "weights": {
-          "attack": 0.42,
-          "defense": 0.25,
-          "reliability": 0.23,
-          "form": 0.1
-        }
-      }
-    },
-    {
-      "player": {
-        "tag": "#QRJG880R0",
-        "name": "FullOn",
-        "townhallLevel": 18
-      },
-      "data": {
-        "score": 1.9934512632023182,
-        "rawScore": 1.9934512632023182,
-        "confidence": 1,
-        "tier": "C",
-        "attackScore": 2.817792760513683,
-        "defenseScore": 0.07469866969174016,
-        "reliability": 0.7214545454545455,
-        "formScore": 2.935,
-        "warsInRoster": 17,
-        "attacksUsed": 29,
-        "attacksAvailable": 34,
-        "avgDestruction": 88.44827586206897,
-        "totalAttacks": 29,
-        "totalStars": 71,
-        "count3Stars": 16,
-        "avgStars": 2.4482758620689653,
-        "threeStarRate": 0.5517241379310345,
-        "totalMissed": 2,
-        "avgPositionDiff": -7.931034482758621,
-        "hasAnyDefense": true,
-        "hadTh17": false,
         "weights": {
           "attack": 0.42,
           "defense": 0.25,
@@ -141,6 +105,42 @@
         "threeStarRate": 0.8076923076923077,
         "totalMissed": 0,
         "avgPositionDiff": -5.346153846153846,
+        "hasAnyDefense": true,
+        "hadTh17": false,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
+    {
+      "player": {
+        "tag": "#QRJG880R0",
+        "name": "FullOn",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 1.8406150307502565,
+        "rawScore": 1.8406150307502565,
+        "confidence": 1,
+        "tier": "C",
+        "attackScore": 2.618777921342107,
+        "defenseScore": 0.07469866969174016,
+        "reliability": 0.7214545454545455,
+        "formScore": 2.2425,
+        "warsInRoster": 17,
+        "attacksUsed": 31,
+        "attacksAvailable": 34,
+        "avgDestruction": 86.09677419354838,
+        "totalAttacks": 31,
+        "totalStars": 74,
+        "count3Stars": 16,
+        "avgStars": 2.3870967741935485,
+        "threeStarRate": 0.5161290322580645,
+        "totalMissed": 2,
+        "avgPositionDiff": -9,
         "hasAnyDefense": true,
         "hadTh17": false,
         "weights": {
@@ -349,6 +349,16 @@
       "prevRank": 17,
       "normalizedScore": 62.88
     },
+    "#908G8UVQ": {
+      "tier": "F",
+      "score": 0,
+      "avgStars": 0,
+      "totalStars": 0,
+      "totalAttacks": 0,
+      "warsInRoster": 0,
+      "totalMissed": 0,
+      "normalizedScore": 0
+    },
     "#GJ2LQVQJ": {
       "tier": "S",
       "score": 2.5147941026631773,
@@ -475,7 +485,7 @@
       "totalAttacks": 33,
       "warsInRoster": 24,
       "totalMissed": 8,
-      "rank": 25,
+      "rank": 24,
       "prevRank": 25,
       "normalizedScore": 55.49
     },
@@ -719,7 +729,7 @@
       "totalAttacks": 26,
       "warsInRoster": 13,
       "totalMissed": 0,
-      "rank": 26,
+      "rank": 25,
       "prevRank": 26,
       "normalizedScore": 54.81
     },
@@ -731,21 +741,21 @@
       "totalAttacks": 55,
       "warsInRoster": 32,
       "totalMissed": 6,
-      "rank": 24,
+      "rank": 23,
       "prevRank": 24,
       "normalizedScore": 56.01
     },
     "#QRJG880R0": {
       "tier": "B",
-      "score": 1.9934512632023182,
-      "avgStars": 2.4482758620689653,
-      "totalStars": 71,
-      "totalAttacks": 29,
+      "score": 1.8406150307502565,
+      "avgStars": 2.3870967741935485,
+      "totalStars": 74,
+      "totalAttacks": 31,
       "warsInRoster": 17,
       "totalMissed": 2,
-      "rank": 23,
+      "rank": 26,
       "prevRank": 23,
-      "normalizedScore": 56.96
+      "normalizedScore": 52.59
     },
     "#RC82GPG": {
       "tier": "C",
