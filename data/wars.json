@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Deep Blue Sea",
         "tag": "#LQYCPRCY",
-        "stars": 0,
-        "destructionPercentage": 0,
+        "stars": 5,
+        "destructionPercentage": 6.133333,
         "members": [
           {
             "tag": "#R8CYLCL0",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 6,
-        "destructionPercentage": 6.6666665
+        "stars": 12,
+        "destructionPercentage": 13.333333
       },
       "sixHourNonAttackers": [
         {
@@ -171,11 +171,6 @@
           "townhallLevel": 18
         },
         {
-          "tag": "#2QL0VR9GU",
-          "name": "Marcola",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#8YJYY92GC",
           "name": "RussiaN",
           "townhallLevel": 19
@@ -198,11 +193,6 @@
         {
           "tag": "#G9Y2L9QJJ",
           "name": "Micael",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#908G8UVQ",
-          "name": "★★DR.DREE★★",
           "townhallLevel": 19
         },
         {
@@ -315,7 +305,14 @@
           "townhallLevel": 19,
           "mapPosition": 16,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 84,
+              "attackerTag": "#R0GPYGL28",
+              "attackerMapPosition": 16
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -341,8 +338,22 @@
           "name": "Marcola",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
-          "defensesReceived": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 6,
+              "defenderTag": "#2P8CQ8JJL"
+            }
+          ],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2P8CQ8JJL",
+              "attackerMapPosition": 10
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -395,7 +406,14 @@
           "name": "★★DR.DREE★★",
           "townhallLevel": 19,
           "mapPosition": 9,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "defenderTag": "#8LVL228RR"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
