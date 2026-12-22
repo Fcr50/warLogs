@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Deep Blue Sea",
         "tag": "#LQYCPRCY",
-        "stars": 10,
-        "destructionPercentage": 12.266666,
+        "stars": 12,
+        "destructionPercentage": 14.833333,
         "members": [
           {
             "tag": "#R8CYLCL0",
@@ -136,18 +136,13 @@
         ]
       },
       "clan": {
-        "stars": 12,
-        "destructionPercentage": 13.333333
+        "stars": 15,
+        "destructionPercentage": 16.666666
       },
       "sixHourNonAttackers": [
         {
           "tag": "#VCPY8PG0",
           "name": "LCdr",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8VCUUPPJP",
-          "name": "Satsugai",
           "townhallLevel": 19
         },
         {
@@ -286,7 +281,14 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 8,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 11,
+              "defenderTag": "#28JCJJJJL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -513,7 +515,14 @@
           "townhallLevel": 19,
           "mapPosition": 6,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 77,
+              "attackerTag": "#2P8LQ0G2",
+              "attackerMapPosition": 6
+            }
+          ],
           "missedAttacks": 0
         },
         {
