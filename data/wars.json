@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 33,
-        "destructionPercentage": 36.666668
+        "stars": 34,
+        "destructionPercentage": 38.9
       },
       "sixHourNonAttackers": [
         {
@@ -224,11 +224,6 @@
           "tag": "#GQU9Y0CQ8",
           "name": "Scok♤",
           "townhallLevel": 19
-        },
-        {
-          "tag": "#GGC0882P0",
-          "name": "Apollo",
-          "townhallLevel": 17
         },
         {
           "tag": "#QJVQVRPU",
@@ -626,7 +621,14 @@
           "name": "Apollo",
           "townhallLevel": 17,
           "mapPosition": 29,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 1,
+              "destructionPercentage": 67,
+              "order": 20,
+              "defenderTag": "#R8CYLCL0"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
