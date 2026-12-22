@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Deep Blue Sea",
         "tag": "#LQYCPRCY",
-        "stars": 28,
-        "destructionPercentage": 32.733334,
+        "stars": 31,
+        "destructionPercentage": 36.066666,
         "members": [
           {
             "tag": "#R8CYLCL0",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 46,
-        "destructionPercentage": 52.233334
+        "stars": 49,
+        "destructionPercentage": 55.566666
       },
       "sixHourNonAttackers": [
         {
@@ -203,11 +203,6 @@
         {
           "tag": "#GQU9Y0CQ8",
           "name": "Scok♤",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
           "townhallLevel": 19
         }
       ],
@@ -576,7 +571,14 @@
               "defenderTag": "#90Q90JJC"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#90Q90JJC",
+              "attackerMapPosition": 18
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -679,7 +681,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 14,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 30,
+              "defenderTag": "#9JL80JUCQ"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         }
