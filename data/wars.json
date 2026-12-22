@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Deep Blue Sea",
         "tag": "#LQYCPRCY",
-        "stars": 15,
-        "destructionPercentage": 18.166666,
+        "stars": 18,
+        "destructionPercentage": 21.5,
         "members": [
           {
             "tag": "#R8CYLCL0",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 24,
-        "destructionPercentage": 26.666666
+        "stars": 27,
+        "destructionPercentage": 30
       },
       "sixHourNonAttackers": [
         {
@@ -154,11 +154,6 @@
           "tag": "#QQC8P9C9R",
           "name": "Gs.prieto",
           "townhallLevel": 19
-        },
-        {
-          "tag": "#QRJG880R0",
-          "name": "FullOn",
-          "townhallLevel": 18
         },
         {
           "tag": "#8YJYY92GC",
@@ -315,7 +310,14 @@
               "defenderTag": "#VRLJY8L2"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#VRLJY8L2",
+              "attackerMapPosition": 23
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -323,7 +325,14 @@
           "name": "FullOn",
           "townhallLevel": 18,
           "mapPosition": 25,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 17,
+              "defenderTag": "#JJRG2RJL"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
