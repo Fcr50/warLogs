@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Deep Blue Sea",
         "tag": "#LQYCPRCY",
-        "stars": 31,
-        "destructionPercentage": 36.066666,
+        "stars": 33,
+        "destructionPercentage": 39.033333,
         "members": [
           {
             "tag": "#R8CYLCL0",
@@ -675,7 +675,14 @@
               "defenderTag": "#R8CYLCL0"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 89,
+              "attackerTag": "#2CY8J0RY9",
+              "attackerMapPosition": 30
+            }
+          ],
           "missedAttacks": 0
         },
         {
