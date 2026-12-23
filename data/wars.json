@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Deep Blue Sea",
         "tag": "#LQYCPRCY",
-        "stars": 39,
-        "destructionPercentage": 45.7,
+        "stars": 42,
+        "destructionPercentage": 49.033333,
         "members": [
           {
             "tag": "#R8CYLCL0",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 52,
-        "destructionPercentage": 58.9
+        "stars": 55,
+        "destructionPercentage": 62.233334
       },
       "sixHourNonAttackers": [
         {
@@ -500,7 +500,14 @@
           "townhallLevel": 19,
           "mapPosition": 19,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#GGYUVYV8",
+              "attackerMapPosition": 20
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -594,6 +601,12 @@
               "destructionPercentage": 100,
               "order": 13,
               "defenderTag": "#9VUQQ2VG"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 37,
+              "defenderTag": "#22R0LCVV"
             }
           ],
           "defensesReceived": [
