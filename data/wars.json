@@ -277,7 +277,20 @@
           "name": "pedro brito",
           "townhallLevel": 19,
           "mapPosition": 28,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 68,
+              "order": 92,
+              "defenderTag": "#22R0LCVV"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 93,
+              "defenderTag": "#9VUQQ2VG"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -482,6 +495,12 @@
               "destructionPercentage": 82,
               "attackerTag": "#2P8CQ8JJL",
               "attackerMapPosition": 10
+            },
+            {
+              "stars": 1,
+              "destructionPercentage": 90,
+              "attackerTag": "#8LVL228RR",
+              "attackerMapPosition": 9
             }
           ],
           "missedAttacks": 0
