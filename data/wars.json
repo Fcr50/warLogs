@@ -3,8 +3,8 @@
     {
       "endTime": "20261223T190604.000Z",
       "startTime": "2026-12-22T19:06:04.000Z",
-      "state": "inWar",
-      "result": "inProgress",
+      "state": "warEnded",
+      "result": "tie",
       "teamSize": 30,
       "absencesRecorded": true,
       "opponent": {
@@ -422,13 +422,19 @@
           ],
           "defensesReceived": [
             {
+              "stars": 2,
+              "destructionPercentage": 81,
+              "attackerTag": "#JJRG2RJL",
+              "attackerMapPosition": 25
+            },
+            {
               "stars": 3,
               "destructionPercentage": 100,
               "attackerTag": "#2G9P289YR",
               "attackerMapPosition": 22
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 1
         },
         {
           "tag": "#2QL0VR9GU",
@@ -457,7 +463,7 @@
               "attackerMapPosition": 10
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 1
         },
         {
           "tag": "#8YJYY92GC",
@@ -551,7 +557,7 @@
               "attackerMapPosition": 9
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 1
         },
         {
           "tag": "#2GP2JUU2",
@@ -625,7 +631,7 @@
               "attackerMapPosition": 12
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#908G8UVQ",
@@ -676,7 +682,7 @@
               "attackerMapPosition": 22
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#QGQJGURCL",
@@ -1047,7 +1053,7 @@
               "attackerMapPosition": 1
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#LYJG0L8G",
@@ -1092,7 +1098,7 @@
               "attackerMapPosition": 27
             }
           ],
-          "missedAttacks": 0
+          "missedAttacks": 2
         },
         {
           "tag": "#GGC0882P0",
