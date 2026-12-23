@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T03:40:27.183Z",
+  "generatedAt": "2026-12-23T03:55:28.326Z",
   "totalWars": 26,
   "liveWar": {
     "opponentName": "Deep Blue Sea",
-    "totalAttacksDone": 21,
+    "totalAttacksDone": 23,
     "totalAttacksExpected": 60
   },
   "ranking": [
@@ -45,6 +45,42 @@
     },
     {
       "player": {
+        "tag": "#VPPQ8VLV",
+        "name": "GABRIEL LOBATO",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 2.0286630772518475,
+        "rawScore": 2.0286630772518475,
+        "confidence": 1,
+        "tier": "C",
+        "attackScore": 2.6646625311970333,
+        "defenseScore": 0.16472371003767006,
+        "reliability": 0.797570850202429,
+        "formScore": 3.18,
+        "warsInRoster": 32,
+        "attacksUsed": 55,
+        "attacksAvailable": 64,
+        "avgDestruction": 94.32727272727273,
+        "totalAttacks": 55,
+        "totalStars": 132,
+        "count3Stars": 28,
+        "avgStars": 2.4,
+        "threeStarRate": 0.509090909090909,
+        "totalMissed": 6,
+        "avgPositionDiff": -0.9090909090909091,
+        "hasAnyDefense": true,
+        "hadTh17": false,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
+    {
+      "player": {
         "tag": "#QRJG880R0",
         "name": "FullOn",
         "townhallLevel": 18
@@ -69,42 +105,6 @@
         "threeStarRate": 0.53125,
         "totalMissed": 2,
         "avgPositionDiff": -8.71875,
-        "hasAnyDefense": true,
-        "hadTh17": false,
-        "weights": {
-          "attack": 0.42,
-          "defense": 0.25,
-          "reliability": 0.23,
-          "form": 0.1
-        }
-      }
-    },
-    {
-      "player": {
-        "tag": "#VPPQ8VLV",
-        "name": "GABRIEL LOBATO",
-        "townhallLevel": 18
-      },
-      "data": {
-        "score": 1.9197537076842284,
-        "rawScore": 1.9197537076842284,
-        "confidence": 1,
-        "tier": "C",
-        "attackScore": 2.481544984607464,
-        "defenseScore": 0.16472371003767006,
-        "reliability": 0.797570850202429,
-        "formScore": 2.8600000000000003,
-        "warsInRoster": 32,
-        "attacksUsed": 53,
-        "attacksAvailable": 64,
-        "avgDestruction": 94.11320754716981,
-        "totalAttacks": 53,
-        "totalStars": 126,
-        "count3Stars": 26,
-        "avgStars": 2.3773584905660377,
-        "threeStarRate": 0.49056603773584906,
-        "totalMissed": 6,
-        "avgPositionDiff": -1,
         "hasAnyDefense": true,
         "hadTh17": false,
         "weights": {
@@ -446,7 +446,7 @@
       "totalAttacks": 45,
       "warsInRoster": 25,
       "totalMissed": 1,
-      "rank": 20,
+      "rank": 21,
       "prevRank": 20,
       "normalizedScore": 57.18
     },
@@ -558,7 +558,7 @@
     },
     "#20CY00CU9": {
       "tier": "C",
-      "score": 0.9577596066439892,
+      "score": 0.9498604613815443,
       "avgStars": 2.477272727272727,
       "totalStars": 109,
       "totalAttacks": 44,
@@ -566,7 +566,7 @@
       "totalMissed": 7,
       "rank": 36,
       "prevRank": 36,
-      "normalizedScore": 27.36
+      "normalizedScore": 27.14
     },
     "#22C820V9L": {
       "tier": "F",
@@ -650,15 +650,15 @@
     },
     "#VPPQ8VLV": {
       "tier": "B",
-      "score": 1.9197537076842284,
-      "avgStars": 2.3773584905660377,
-      "totalStars": 126,
-      "totalAttacks": 53,
+      "score": 2.0286630772518475,
+      "avgStars": 2.4,
+      "totalStars": 132,
+      "totalAttacks": 55,
       "warsInRoster": 32,
       "totalMissed": 6,
-      "rank": 22,
+      "rank": 20,
       "prevRank": 22,
-      "normalizedScore": 54.85
+      "normalizedScore": 57.96
     },
     "#QRJG880R0": {
       "tier": "B",
@@ -668,7 +668,7 @@
       "totalAttacks": 32,
       "warsInRoster": 18,
       "totalMissed": 2,
-      "rank": 21,
+      "rank": 22,
       "prevRank": 21,
       "normalizedScore": 55.54
     },
