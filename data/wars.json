@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 15,
-        "destructionPercentage": 16.666666
+        "stars": 21,
+        "destructionPercentage": 23.333334
       },
       "sixHourNonAttackers": [
         {
@@ -226,11 +226,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#PLU2VCLG",
-          "name": "Phoenix",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#VPPQ8VLV",
           "name": "GABRIEL LOBATO",
           "townhallLevel": 18
@@ -243,11 +238,6 @@
         {
           "tag": "#20CY00CU9",
           "name": "-Bonb- ||",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29JQ2PCVL",
-          "name": "¥vini¥",
           "townhallLevel": 19
         },
         {
@@ -526,7 +516,14 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 4,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 22,
+              "defenderTag": "#8J99QRJ9L"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -576,7 +573,14 @@
           "name": "¥vini¥",
           "townhallLevel": 19,
           "mapPosition": 17,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 23,
+              "defenderTag": "#VYG0P8P"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
