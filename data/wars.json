@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Revenge Academy",
         "tag": "#2R0UV0800",
-        "stars": 0,
-        "destructionPercentage": 0,
+        "stars": 24,
+        "destructionPercentage": 26.666666,
         "members": [
           {
             "tag": "#LP9GCV0Y",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 0,
-        "destructionPercentage": 0
+        "stars": 9,
+        "destructionPercentage": 10
       },
       "sixHourNonAttackers": [
         {
@@ -221,16 +221,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#GJ2LQVQJ",
-          "name": "Fer",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#URR0QLV",
-          "name": "Victor Daniel",
-          "townhallLevel": 18
-        },
-        {
           "tag": "#GRLPU9R9",
           "name": "Eder",
           "townhallLevel": 19
@@ -263,11 +253,6 @@
         {
           "tag": "#2QLC0JUP0",
           "name": "MarlonM",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#GGVCRYP8P",
-          "name": "gui",
           "townhallLevel": 19
         },
         {
@@ -343,7 +328,14 @@
           "townhallLevel": 18,
           "mapPosition": 24,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#GCYCYVV2",
+              "attackerMapPosition": 24
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -424,7 +416,14 @@
           "townhallLevel": 19,
           "mapPosition": 21,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9VYPG29Q",
+              "attackerMapPosition": 21
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -433,7 +432,14 @@
           "townhallLevel": 19,
           "mapPosition": 1,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9VQYRUG8",
+              "attackerMapPosition": 1
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -441,8 +447,28 @@
           "name": "Fer",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attacks": [],
-          "defensesReceived": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 1,
+              "defenderTag": "#9YCJVUR9"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "defenderTag": "#9Y8J8Q0PU"
+            }
+          ],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QVRCPUJLP",
+              "attackerMapPosition": 9
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -450,7 +476,14 @@
           "name": "Victor Daniel",
           "townhallLevel": 18,
           "mapPosition": 27,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 10,
+              "defenderTag": "#QCCLG0Q02"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -469,7 +502,14 @@
           "townhallLevel": 19,
           "mapPosition": 4,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Q2Q02CLL2",
+              "attackerMapPosition": 11
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -487,7 +527,14 @@
           "townhallLevel": 19,
           "mapPosition": 3,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9VQYRUG8",
+              "attackerMapPosition": 1
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -514,7 +561,14 @@
           "townhallLevel": 19,
           "mapPosition": 2,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#Q2Q02CLL2",
+              "attackerMapPosition": 11
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -522,7 +576,14 @@
           "name": "gui",
           "townhallLevel": 19,
           "mapPosition": 10,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 91,
+              "order": 3,
+              "defenderTag": "#9Y8J8Q0PU"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -559,7 +620,14 @@
           "townhallLevel": 19,
           "mapPosition": 14,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LL8U2U2U2",
+              "attackerMapPosition": 14
+            }
+          ],
           "missedAttacks": 0
         }
       ]
