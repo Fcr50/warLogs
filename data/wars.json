@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Revenge Academy",
         "tag": "#2R0UV0800",
-        "stars": 24,
-        "destructionPercentage": 26.666666,
+        "stars": 33,
+        "destructionPercentage": 36.666668,
         "members": [
           {
             "tag": "#LP9GCV0Y",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 9,
-        "destructionPercentage": 10
+        "stars": 15,
+        "destructionPercentage": 16.666666
       },
       "sixHourNonAttackers": [
         {
@@ -251,16 +251,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#2QLC0JUP0",
-          "name": "MarlonM",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LYJG0L8G",
-          "name": "GLADIADOR!!!",
-          "townhallLevel": 19
-        },
-        {
           "tag": "#J0C9LYJ",
           "name": "ЯΛFΛΣᄂ",
           "townhallLevel": 18
@@ -292,7 +282,14 @@
           "townhallLevel": 19,
           "mapPosition": 7,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QVRCPUJLP",
+              "attackerMapPosition": 9
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -344,7 +341,14 @@
           "townhallLevel": 19,
           "mapPosition": 8,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LGP0YJPU0",
+              "attackerMapPosition": 3
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -380,7 +384,14 @@
           "townhallLevel": 19,
           "mapPosition": 6,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LGP0YJPU0",
+              "attackerMapPosition": 3
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -560,7 +571,14 @@
           "name": "MarlonM",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 13,
+              "defenderTag": "#GP00U808"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -592,7 +610,14 @@
           "name": "GLADIADOR!!!",
           "townhallLevel": 19,
           "mapPosition": 23,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 17,
+              "defenderTag": "#LP9GCV0Y"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
