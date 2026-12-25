@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Revenge Academy",
         "tag": "#2R0UV0800",
-        "stars": 80,
-        "destructionPercentage": 88.6,
+        "stars": 84,
+        "destructionPercentage": 93.333336,
         "members": [
           {
             "tag": "#LP9GCV0Y",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 49,
-        "destructionPercentage": 56.366665
+        "stars": 52,
+        "destructionPercentage": 59.7
       },
       "sixHourNonAttackers": [
         {
@@ -273,7 +273,14 @@
           "townhallLevel": 19,
           "mapPosition": 28,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LVRRGVVJ",
+              "attackerMapPosition": 28
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -557,9 +564,21 @@
               "destructionPercentage": 100,
               "order": 10,
               "defenderTag": "#QCCLG0Q02"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 50,
+              "defenderTag": "#2YG9Q09L2"
             }
           ],
           "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LVRRGVVJ",
+              "attackerMapPosition": 28
+            },
             {
               "stars": 2,
               "destructionPercentage": 58,
