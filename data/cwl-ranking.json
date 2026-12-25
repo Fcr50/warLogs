@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T11:25:24.284Z",
+  "generatedAt": "2026-12-25T11:40:32.247Z",
   "totalWars": 27,
   "liveWar": {
     "opponentName": "Revenge Academy",
-    "totalAttacksDone": 26,
+    "totalAttacksDone": 27,
     "totalAttacksExpected": 60
   },
   "ranking": [
@@ -81,6 +81,42 @@
     },
     {
       "player": {
+        "tag": "#QRJG880R0",
+        "name": "FullOn",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 1.9311312085470158,
+        "rawScore": 1.9311312085470158,
+        "confidence": 1,
+        "tier": "C",
+        "attackScore": 2.532859783249309,
+        "defenseScore": 0.07284176585059089,
+        "reliability": 0.7233618233618233,
+        "formScore": 3.5,
+        "warsInRoster": 19,
+        "attacksUsed": 33,
+        "attacksAvailable": 38,
+        "avgDestruction": 86.93939393939394,
+        "totalAttacks": 33,
+        "totalStars": 80,
+        "count3Stars": 18,
+        "avgStars": 2.4242424242424243,
+        "threeStarRate": 0.5454545454545454,
+        "totalMissed": 3,
+        "avgPositionDiff": -8.454545454545455,
+        "hasAnyDefense": true,
+        "hadTh17": false,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
+    {
+      "player": {
         "tag": "#VQYCURG0",
         "name": "Edberg",
         "townhallLevel": 18
@@ -105,42 +141,6 @@
         "threeStarRate": 0.8076923076923077,
         "totalMissed": 0,
         "avgPositionDiff": -5.346153846153846,
-        "hasAnyDefense": true,
-        "hadTh17": false,
-        "weights": {
-          "attack": 0.42,
-          "defense": 0.25,
-          "reliability": 0.23,
-          "form": 0.1
-        }
-      }
-    },
-    {
-      "player": {
-        "tag": "#QRJG880R0",
-        "name": "FullOn",
-        "townhallLevel": 18
-      },
-      "data": {
-        "score": 1.8457641383281747,
-        "rawScore": 1.8457641383281747,
-        "confidence": 1,
-        "tier": "C",
-        "attackScore": 2.329604854156831,
-        "defenseScore": 0.07284176585059089,
-        "reliability": 0.7233618233618233,
-        "formScore": 3.5,
-        "warsInRoster": 19,
-        "attacksUsed": 32,
-        "attacksAvailable": 38,
-        "avgDestruction": 86.53125,
-        "totalAttacks": 32,
-        "totalStars": 77,
-        "count3Stars": 17,
-        "avgStars": 2.40625,
-        "threeStarRate": 0.53125,
-        "totalMissed": 3,
-        "avgPositionDiff": -8.71875,
         "hasAnyDefense": true,
         "hadTh17": false,
         "weights": {
@@ -433,7 +433,7 @@
       "warsInRoster": 45,
       "totalMissed": 3,
       "rank": 18,
-      "prevRank": 20,
+      "prevRank": 18,
       "normalizedScore": 61.43
     },
     "#QJLQLUURY": {
@@ -529,7 +529,7 @@
       "warsInRoster": 26,
       "totalMissed": 1,
       "rank": 19,
-      "prevRank": 18,
+      "prevRank": 19,
       "normalizedScore": 60.34
     },
     "#G9Y2L9QJJ": {
@@ -666,7 +666,7 @@
       "totalAttacks": 26,
       "warsInRoster": 13,
       "totalMissed": 0,
-      "rank": 21,
+      "rank": 22,
       "prevRank": 21,
       "normalizedScore": 54.62
     },
@@ -694,15 +694,15 @@
     },
     "#QRJG880R0": {
       "tier": "B",
-      "score": 1.8457641383281747,
-      "avgStars": 2.40625,
-      "totalStars": 77,
-      "totalAttacks": 32,
+      "score": 1.9311312085470158,
+      "avgStars": 2.4242424242424243,
+      "totalStars": 80,
+      "totalAttacks": 33,
       "warsInRoster": 19,
       "totalMissed": 3,
-      "rank": 22,
+      "rank": 21,
       "prevRank": 22,
-      "normalizedScore": 52.74
+      "normalizedScore": 55.18
     },
     "#URR0QLV": {
       "tier": "A",
@@ -725,7 +725,7 @@
       "warsInRoster": 33,
       "totalMissed": 6,
       "rank": 20,
-      "prevRank": 19,
+      "prevRank": 20,
       "normalizedScore": 58.99
     },
     "#GGC0882P0": {
