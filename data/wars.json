@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 55,
-        "destructionPercentage": 63.033333
+        "stars": 58,
+        "destructionPercentage": 66.36667
       },
       "sixHourNonAttackers": [
         {
@@ -323,7 +323,14 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 22,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 67,
+              "defenderTag": "#8JQV99PY"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -539,6 +546,12 @@
               "destructionPercentage": 100,
               "attackerTag": "#9YCJVUR9",
               "attackerMapPosition": 5
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 98,
+              "attackerTag": "#8JQV99PY",
+              "attackerMapPosition": 22
             },
             {
               "stars": 2,
@@ -773,6 +786,12 @@
               "destructionPercentage": 100,
               "attackerTag": "#9YCJVUR9",
               "attackerMapPosition": 5
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#8JQV99PY",
+              "attackerMapPosition": 22
             },
             {
               "stars": 3,
