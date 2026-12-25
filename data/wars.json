@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Revenge Academy",
         "tag": "#2R0UV0800",
-        "stars": 68,
-        "destructionPercentage": 75.26667,
+        "stars": 71,
+        "destructionPercentage": 78.6,
         "members": [
           {
             "tag": "#LP9GCV0Y",
@@ -562,7 +562,14 @@
           "townhallLevel": 19,
           "mapPosition": 18,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2R28JP2G",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
