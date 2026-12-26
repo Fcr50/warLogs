@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Sliwkiwkompocie",
         "tag": "#GUCRJ8P0",
-        "stars": 22,
-        "destructionPercentage": 26.366667,
+        "stars": 26,
+        "destructionPercentage": 32.633335,
         "members": [
           {
             "tag": "#8V0V29CGU",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 18,
-        "destructionPercentage": 20
+        "stars": 21,
+        "destructionPercentage": 23.333334
       },
       "sixHourNonAttackers": [
         {
@@ -209,11 +209,6 @@
           "tag": "#URR0QLV",
           "name": "Victor Daniel",
           "townhallLevel": 18
-        },
-        {
-          "tag": "#PLU2VCLG",
-          "name": "Phoenix",
-          "townhallLevel": 19
         },
         {
           "tag": "#29LP0VJV0",
@@ -394,7 +389,14 @@
           "townhallLevel": 19,
           "mapPosition": 13,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#J929V22R",
+              "attackerMapPosition": 13
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -458,7 +460,14 @@
               "defenderTag": "#9JQ88YCY"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 1,
+              "destructionPercentage": 88,
+              "attackerTag": "#LC0J8GY2R",
+              "attackerMapPosition": 1
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -507,7 +516,14 @@
           "name": "Phoenix",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 16,
+              "defenderTag": "#Y8QQLJRG"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
