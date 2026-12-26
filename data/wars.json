@@ -10,8 +10,8 @@
       "opponent": {
         "name": "Sliwkiwkompocie",
         "tag": "#GUCRJ8P0",
-        "stars": 55,
-        "destructionPercentage": 67.73333,
+        "stars": 58,
+        "destructionPercentage": 68.53333,
         "members": [
           {
             "tag": "#8V0V29CGU",
@@ -136,18 +136,13 @@
         ]
       },
       "clan": {
-        "stars": 30,
-        "destructionPercentage": 33.333332
+        "stars": 33,
+        "destructionPercentage": 36.666668
       },
       "sixHourNonAttackers": [
         {
           "tag": "#VCPY8PG0",
           "name": "LCdr",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8VCUUPPJP",
-          "name": "Satsugai",
           "townhallLevel": 19
         },
         {
@@ -263,7 +258,14 @@
           "name": "Satsugai",
           "townhallLevel": 19,
           "mapPosition": 9,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 34,
+              "defenderTag": "#8C09U8LPQ"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -507,6 +509,12 @@
               "destructionPercentage": 88,
               "attackerTag": "#LC0J8GY2R",
               "attackerMapPosition": 1
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2QY2CGP8P",
+              "attackerMapPosition": 20
             }
           ],
           "missedAttacks": 0
@@ -594,6 +602,12 @@
               "destructionPercentage": 88,
               "attackerTag": "#8V0V29CGU",
               "attackerMapPosition": 17
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#2QY2CGP8P",
+              "attackerMapPosition": 20
             }
           ],
           "missedAttacks": 0
