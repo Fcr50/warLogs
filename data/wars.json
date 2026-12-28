@@ -10,8 +10,8 @@
       "opponent": {
         "name": "CARTHAGO",
         "tag": "#2QRGY0G88",
-        "stars": 14,
-        "destructionPercentage": 16.2,
+        "stars": 18,
+        "destructionPercentage": 20,
         "members": [
           {
             "tag": "#CV0CVYQP",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 12,
-        "destructionPercentage": 13.333333
+        "stars": 15,
+        "destructionPercentage": 16.666666
       },
       "sixHourNonAttackers": [
         {
@@ -223,11 +223,6 @@
         {
           "tag": "#20CY00CU9",
           "name": "-Bonb- ||",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#29JQ2PCVL",
-          "name": "¥vini¥",
           "townhallLevel": 19
         },
         {
@@ -487,7 +482,14 @@
           "townhallLevel": 19,
           "mapPosition": 7,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QPQJJRVL",
+              "attackerMapPosition": 12
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -504,7 +506,14 @@
           "name": "¥vini¥",
           "townhallLevel": 19,
           "mapPosition": 19,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 14,
+              "defenderTag": "#YCCRU2VU9"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -517,9 +526,21 @@
           "defensesReceived": [
             {
               "stars": 2,
+              "destructionPercentage": 81,
+              "attackerTag": "#2CR9V82CV",
+              "attackerMapPosition": 3
+            },
+            {
+              "stars": 2,
               "destructionPercentage": 86,
               "attackerTag": "#2YQ08YRYR",
               "attackerMapPosition": 4
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QGYYGP9R",
+              "attackerMapPosition": 1
             }
           ],
           "missedAttacks": 0
