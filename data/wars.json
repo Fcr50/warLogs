@@ -10,8 +10,8 @@
       "opponent": {
         "name": "CARTHAGO",
         "tag": "#2QRGY0G88",
-        "stars": 0,
-        "destructionPercentage": 0,
+        "stars": 6,
+        "destructionPercentage": 6.6666665,
         "members": [
           {
             "tag": "#CV0CVYQP",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 2,
-        "destructionPercentage": 3.2
+        "stars": 12,
+        "destructionPercentage": 13.333333
       },
       "sixHourNonAttackers": [
         {
@@ -148,11 +148,6 @@
         {
           "tag": "#8VCUUPPJP",
           "name": "Satsugai",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QQC8P9C9R",
-          "name": "Gs.prieto",
           "townhallLevel": 19
         },
         {
@@ -203,11 +198,6 @@
         {
           "tag": "#QGQJGURCL",
           "name": "SAFONOV",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#GJ2LQVQJ",
-          "name": "Fer",
           "townhallLevel": 19
         },
         {
@@ -279,11 +269,6 @@
           "tag": "#PC2Y9RRJR",
           "name": "♠︎♣︎rei alex♣︎♠",
           "townhallLevel": 19
-        },
-        {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
-          "townhallLevel": 19
         }
       ],
       "members": [
@@ -310,7 +295,20 @@
           "name": "Gs.prieto",
           "townhallLevel": 19,
           "mapPosition": 15,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 3,
+              "defenderTag": "#LPGCPL8QY"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "defenderTag": "#G9UR2C28"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -425,7 +423,14 @@
           "name": "Fer",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 6,
+              "defenderTag": "#8VG9VVJ8V"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -507,7 +512,14 @@
           "townhallLevel": 19,
           "mapPosition": 1,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QP08JY0LV",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -516,7 +528,14 @@
           "townhallLevel": 19,
           "mapPosition": 2,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#QP08JY0LV",
+              "attackerMapPosition": 7
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -560,7 +579,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 17,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 7,
+              "defenderTag": "#J2GRYQJ9"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         }
