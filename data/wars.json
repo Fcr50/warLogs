@@ -10,8 +10,8 @@
       "opponent": {
         "name": "CARTHAGO",
         "tag": "#2QRGY0G88",
-        "stars": 38,
-        "destructionPercentage": 43.233334,
+        "stars": 47,
+        "destructionPercentage": 53.233334,
         "members": [
           {
             "tag": "#CV0CVYQP",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 24,
-        "destructionPercentage": 26.666666
+        "stars": 30,
+        "destructionPercentage": 33.333332
       },
       "sixHourNonAttackers": [
         {
@@ -151,11 +151,6 @@
           "townhallLevel": 19
         },
         {
-          "tag": "#QRJG880R0",
-          "name": "FullOn",
-          "townhallLevel": 18
-        },
-        {
           "tag": "#2QL0VR9GU",
           "name": "Marcola",
           "townhallLevel": 19
@@ -163,11 +158,6 @@
         {
           "tag": "#8YJYY92GC",
           "name": "RussiaN",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#8CJ8YJY0P",
-          "name": "ChrolloLucilfer",
           "townhallLevel": 19
         },
         {
@@ -320,7 +310,14 @@
           "name": "FullOn",
           "townhallLevel": 18,
           "mapPosition": 27,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 27,
+              "defenderTag": "#8QJG282P"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -354,8 +351,22 @@
           "name": "ChrolloLucilfer",
           "townhallLevel": 19,
           "mapPosition": 14,
-          "attacks": [],
-          "defensesReceived": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 26,
+              "defenderTag": "#2RLR9CYPU"
+            }
+          ],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#G9UR2C28",
+              "attackerMapPosition": 11
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -389,7 +400,14 @@
           "townhallLevel": 19,
           "mapPosition": 13,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#G9UR2C28",
+              "attackerMapPosition": 11
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -647,7 +665,14 @@
           "townhallLevel": 19,
           "mapPosition": 26,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#LCJYUPRY9",
+              "attackerMapPosition": 26
+            }
+          ],
           "missedAttacks": 0
         },
         {
