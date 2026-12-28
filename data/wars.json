@@ -10,8 +10,8 @@
       "opponent": {
         "name": "CARTHAGO",
         "tag": "#2QRGY0G88",
-        "stars": 53,
-        "destructionPercentage": 59.9,
+        "stars": 59,
+        "destructionPercentage": 66.566666,
         "members": [
           {
             "tag": "#CV0CVYQP",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 33,
-        "destructionPercentage": 36.666668
+        "stars": 36,
+        "destructionPercentage": 40
       },
       "sixHourNonAttackers": [
         {
@@ -173,11 +173,6 @@
         {
           "tag": "#G9Y2L9QJJ",
           "name": "Micael",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#JCRQGG9P",
-          "name": "Rodrigo-br",
           "townhallLevel": 19
         },
         {
@@ -400,7 +395,14 @@
           "townhallLevel": 19,
           "mapPosition": 16,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9QQPPY0C8",
+              "attackerMapPosition": 13
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -447,7 +449,14 @@
           "name": "Rodrigo-br",
           "townhallLevel": 19,
           "mapPosition": 24,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 36,
+              "defenderTag": "#2929CPP0L"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -731,7 +740,14 @@
               "defenderTag": "#J2GRYQJ9"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#9QQPPY0C8",
+              "attackerMapPosition": 13
+            }
+          ],
           "missedAttacks": 0
         }
       ]
