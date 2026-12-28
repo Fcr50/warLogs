@@ -10,8 +10,8 @@
       "opponent": {
         "name": "CARTHAGO",
         "tag": "#2QRGY0G88",
-        "stars": 27,
-        "destructionPercentage": 30,
+        "stars": 32,
+        "destructionPercentage": 36.566666,
         "members": [
           {
             "tag": "#CV0CVYQP",
@@ -362,7 +362,14 @@
           "townhallLevel": 19,
           "mapPosition": 8,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#8VQCJLYUQ",
+              "attackerMapPosition": 10
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -460,7 +467,14 @@
               "defenderTag": "#2URG9L9PQ"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 97,
+              "attackerTag": "#9JRCPCP82",
+              "attackerMapPosition": 28
+            }
+          ],
           "missedAttacks": 0
         },
         {
