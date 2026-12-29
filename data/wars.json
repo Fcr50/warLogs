@@ -782,7 +782,20 @@
           "name": "-Bonb- ||",
           "townhallLevel": 19,
           "mapPosition": 23,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 91,
+              "defenderTag": "#QGYYGP9R"
+            },
+            {
+              "stars": 2,
+              "destructionPercentage": 94,
+              "order": 92,
+              "defenderTag": "#8V2C9RYJ"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 1,
@@ -934,6 +947,12 @@
             }
           ],
           "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 66,
+              "attackerTag": "#CV0CVYQP",
+              "attackerMapPosition": 16
+            },
             {
               "stars": 3,
               "destructionPercentage": 100,
