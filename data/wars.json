@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 20,
-        "destructionPercentage": 23.033333
+        "stars": 23,
+        "destructionPercentage": 26.366667
       },
       "sixHourNonAttackers": [
         {
@@ -223,11 +223,6 @@
         {
           "tag": "#GGVCRYP8P",
           "name": "gui",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#P9C0LVLU2",
-          "name": "VINGADOR⚡",
           "townhallLevel": 19
         },
         {
@@ -599,7 +594,14 @@
           "name": "VINGADOR⚡",
           "townhallLevel": 19,
           "mapPosition": 1,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 26,
+              "defenderTag": "#28JRGPPPU"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 2,
