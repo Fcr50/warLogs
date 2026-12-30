@@ -10,8 +10,8 @@
       "opponent": {
         "name": "The Attacker",
         "tag": "#PJP02UP8",
-        "stars": 12,
-        "destructionPercentage": 13.333333,
+        "stars": 20,
+        "destructionPercentage": 26.166666,
         "members": [
           {
             "tag": "#8GCLYY02U",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 0,
-        "destructionPercentage": 0
+        "stars": 6,
+        "destructionPercentage": 6.6666665
       },
       "sixHourNonAttackers": [
         {
@@ -153,11 +153,6 @@
         {
           "tag": "#QQC8P9C9R",
           "name": "Gs.prieto",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#LVPLJVLVG",
-          "name": "zoldyck",
           "townhallLevel": 19
         },
         {
@@ -193,11 +188,6 @@
         {
           "tag": "#QGQJGURCL",
           "name": "SAFONOV",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#GJ2LQVQJ",
-          "name": "Fer",
           "townhallLevel": 19
         },
         {
@@ -331,7 +321,14 @@
           "name": "zoldyck",
           "townhallLevel": 19,
           "mapPosition": 23,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 5,
+              "defenderTag": "#P0RRLRRR"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -341,7 +338,14 @@
           "townhallLevel": 18,
           "mapPosition": 25,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 93,
+              "attackerTag": "#8Q0C0V80L",
+              "attackerMapPosition": 27
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -410,7 +414,14 @@
           "name": "Fer",
           "townhallLevel": 19,
           "mapPosition": 5,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 7,
+              "defenderTag": "#8U2GGJRP8"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -454,7 +465,14 @@
           "townhallLevel": 19,
           "mapPosition": 3,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 94,
+              "attackerTag": "#99U902LU",
+              "attackerMapPosition": 17
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -463,7 +481,14 @@
           "townhallLevel": 18,
           "mapPosition": 26,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 99,
+              "attackerTag": "#8Q0C0V80L",
+              "attackerMapPosition": 27
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -524,7 +549,14 @@
           "townhallLevel": 19,
           "mapPosition": 1,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 99,
+              "attackerTag": "#2VPQRV0VC",
+              "attackerMapPosition": 15
+            }
+          ],
           "missedAttacks": 0
         },
         {
