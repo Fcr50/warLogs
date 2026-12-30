@@ -10,8 +10,8 @@
       "opponent": {
         "name": "The Attacker",
         "tag": "#PJP02UP8",
-        "stars": 25,
-        "destructionPercentage": 34.2,
+        "stars": 26,
+        "destructionPercentage": 34.4,
         "members": [
           {
             "tag": "#8GCLYY02U",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 6,
-        "destructionPercentage": 6.6666665
+        "stars": 9,
+        "destructionPercentage": 10
       },
       "sixHourNonAttackers": [
         {
@@ -183,11 +183,6 @@
         {
           "tag": "#JCRQGG9P",
           "name": "Rodrigo-br",
-          "townhallLevel": 19
-        },
-        {
-          "tag": "#QGQJGURCL",
-          "name": "SAFONOV",
           "townhallLevel": 19
         },
         {
@@ -419,7 +414,14 @@
           "name": "SAFONOV",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 15,
+              "defenderTag": "#9PC8VL9Q8"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
@@ -485,6 +487,12 @@
               "destructionPercentage": 94,
               "attackerTag": "#99U902LU",
               "attackerMapPosition": 17
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#8UCQJYV9L",
+              "attackerMapPosition": 3
             }
           ],
           "missedAttacks": 0
