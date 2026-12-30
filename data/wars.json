@@ -10,8 +10,8 @@
       "opponent": {
         "name": "The Attacker",
         "tag": "#PJP02UP8",
-        "stars": 41,
-        "destructionPercentage": 51.066666,
+        "stars": 44,
+        "destructionPercentage": 54.4,
         "members": [
           {
             "tag": "#8GCLYY02U",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 18,
-        "destructionPercentage": 20
+        "stars": 20,
+        "destructionPercentage": 23.033333
       },
       "sixHourNonAttackers": [
         {
@@ -249,11 +249,6 @@
           "tag": "#GGC0882P0",
           "name": "Apollo",
           "townhallLevel": 17
-        },
-        {
-          "tag": "#QJVQVRPU",
-          "name": "Frnnn",
-          "townhallLevel": 19
         },
         {
           "tag": "#QJLQLUURY",
@@ -396,7 +391,14 @@
           "townhallLevel": 19,
           "mapPosition": 13,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#PUYJ9Y80Y",
+              "attackerMapPosition": 14
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -672,7 +674,14 @@
           "name": "Frnnn",
           "townhallLevel": 19,
           "mapPosition": 14,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 2,
+              "destructionPercentage": 91,
+              "order": 25,
+              "defenderTag": "#PUYJ9Y80Y"
+            }
+          ],
           "defensesReceived": [],
           "missedAttacks": 0
         },
