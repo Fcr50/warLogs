@@ -10,8 +10,8 @@
       "opponent": {
         "name": "The Attacker",
         "tag": "#PJP02UP8",
-        "stars": 49,
-        "destructionPercentage": 58.766666,
+        "stars": 52,
+        "destructionPercentage": 62.1,
         "members": [
           {
             "tag": "#8GCLYY02U",
@@ -466,7 +466,14 @@
               "defenderTag": "#2VPQRV0VC"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#YJYQL0JVJ",
+              "attackerMapPosition": 19
+            }
+          ],
           "missedAttacks": 0
         },
         {
