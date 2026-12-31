@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T14:55:27.118Z",
+  "generatedAt": "2026-12-31T15:10:31.904Z",
   "totalWars": 25,
   "liveWar": {
     "opponentName": "The Attacker",
-    "totalAttacksDone": 48,
+    "totalAttacksDone": 50,
     "totalAttacksExpected": 60
   },
   "ranking": [
@@ -35,42 +35,6 @@
         "avgPositionDiff": -2.6867469879518073,
         "hasAnyDefense": true,
         "hadTh17": true,
-        "weights": {
-          "attack": 0.42,
-          "defense": 0.25,
-          "reliability": 0.23,
-          "form": 0.1
-        }
-      }
-    },
-    {
-      "player": {
-        "tag": "#QRJG880R0",
-        "name": "FullOn",
-        "townhallLevel": 18
-      },
-      "data": {
-        "score": 1.973576538184809,
-        "rawScore": 1.973576538184809,
-        "confidence": 1,
-        "tier": "C",
-        "attackScore": 2.750893780618175,
-        "defenseScore": 0.08180152437762467,
-        "reliability": 0.7387692307692308,
-        "formScore": 2.88,
-        "warsInRoster": 22,
-        "attacksUsed": 37,
-        "attacksAvailable": 44,
-        "avgDestruction": 87.70270270270271,
-        "totalAttacks": 37,
-        "totalStars": 91,
-        "count3Stars": 21,
-        "avgStars": 2.4594594594594597,
-        "threeStarRate": 0.5675675675675675,
-        "totalMissed": 3,
-        "avgPositionDiff": -8.18918918918919,
-        "hasAnyDefense": true,
-        "hadTh17": false,
         "weights": {
           "attack": 0.42,
           "defense": 0.25,
@@ -141,6 +105,42 @@
         "threeStarRate": 0.8076923076923077,
         "totalMissed": 0,
         "avgPositionDiff": -5.346153846153846,
+        "hasAnyDefense": true,
+        "hadTh17": false,
+        "weights": {
+          "attack": 0.42,
+          "defense": 0.25,
+          "reliability": 0.23,
+          "form": 0.1
+        }
+      }
+    },
+    {
+      "player": {
+        "tag": "#QRJG880R0",
+        "name": "FullOn",
+        "townhallLevel": 18
+      },
+      "data": {
+        "score": 1.8312385297125153,
+        "rawScore": 1.8312385297125153,
+        "confidence": 1,
+        "tier": "C",
+        "attackScore": 2.5756842366365236,
+        "defenseScore": 0.08180152437762467,
+        "reliability": 0.7387692307692308,
+        "formScore": 2.1925,
+        "warsInRoster": 22,
+        "attacksUsed": 39,
+        "attacksAvailable": 44,
+        "avgDestruction": 85.1025641025641,
+        "totalAttacks": 39,
+        "totalStars": 94,
+        "count3Stars": 21,
+        "avgStars": 2.41025641025641,
+        "threeStarRate": 0.5384615384615384,
+        "totalMissed": 3,
+        "avgPositionDiff": -8.974358974358974,
         "hasAnyDefense": true,
         "hadTh17": false,
         "weights": {
@@ -226,18 +226,6 @@
   ],
   "noDataList": [],
   "statsByTag": {
-    "#PLU2VCLG": {
-      "tier": "S",
-      "score": 2.504947798017471,
-      "avgStars": 2.7857142857142856,
-      "totalStars": 234,
-      "totalAttacks": 84,
-      "warsInRoster": 45,
-      "totalMissed": 2,
-      "rank": 2,
-      "prevRank": 2,
-      "normalizedScore": 71.57
-    },
     "#2QLC0JUP0": {
       "tier": "B",
       "score": 2.207649876020831,
@@ -249,6 +237,18 @@
       "rank": 15,
       "prevRank": 15,
       "normalizedScore": 63.08
+    },
+    "#PLU2VCLG": {
+      "tier": "S",
+      "score": 2.504947798017471,
+      "avgStars": 2.7857142857142856,
+      "totalStars": 234,
+      "totalAttacks": 84,
+      "warsInRoster": 45,
+      "totalMissed": 2,
+      "rank": 2,
+      "prevRank": 2,
+      "normalizedScore": 71.57
     },
     "#YPVQVU982": {
       "tier": "B",
@@ -330,7 +330,7 @@
       "totalAttacks": 83,
       "warsInRoster": 43,
       "totalMissed": 1,
-      "rank": 24,
+      "rank": 23,
       "prevRank": 24,
       "normalizedScore": 52.5
     },
@@ -430,18 +430,6 @@
       "prevRank": 37,
       "normalizedScore": 26.02
     },
-    "#QQC8P9C9R": {
-      "tier": "A",
-      "score": 2.462244738235111,
-      "avgStars": 2.802197802197802,
-      "totalStars": 255,
-      "totalAttacks": 91,
-      "warsInRoster": 46,
-      "totalMissed": 0,
-      "rank": 5,
-      "prevRank": 5,
-      "normalizedScore": 70.35
-    },
     "#VCPY8PG0": {
       "tier": "A",
       "score": 2.326780367647892,
@@ -453,6 +441,18 @@
       "rank": 12,
       "prevRank": 12,
       "normalizedScore": 66.48
+    },
+    "#QQC8P9C9R": {
+      "tier": "A",
+      "score": 2.462244738235111,
+      "avgStars": 2.802197802197802,
+      "totalStars": 255,
+      "totalAttacks": 91,
+      "warsInRoster": 46,
+      "totalMissed": 0,
+      "rank": 5,
+      "prevRank": 5,
+      "normalizedScore": 70.35
     },
     "#PPPUQPVJY": {
       "tier": "C",
@@ -660,7 +660,7 @@
       "totalAttacks": 26,
       "warsInRoster": 13,
       "totalMissed": 0,
-      "rank": 23,
+      "rank": 22,
       "prevRank": 23,
       "normalizedScore": 54.81
     },
@@ -684,21 +684,21 @@
       "totalAttacks": 59,
       "warsInRoster": 34,
       "totalMissed": 6,
-      "rank": 22,
+      "rank": 21,
       "prevRank": 22,
       "normalizedScore": 55.49
     },
     "#QRJG880R0": {
       "tier": "B",
-      "score": 1.973576538184809,
-      "avgStars": 2.4594594594594597,
-      "totalStars": 91,
-      "totalAttacks": 37,
+      "score": 1.8312385297125153,
+      "avgStars": 2.41025641025641,
+      "totalStars": 94,
+      "totalAttacks": 39,
       "warsInRoster": 22,
       "totalMissed": 3,
-      "rank": 21,
+      "rank": 24,
       "prevRank": 21,
-      "normalizedScore": 56.39
+      "normalizedScore": 52.32
     },
     "#RC82GPG": {
       "tier": "C",
