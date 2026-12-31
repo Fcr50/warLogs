@@ -499,7 +499,20 @@
           "name": "i-Vinni",
           "townhallLevel": 19,
           "mapPosition": 13,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 1,
+              "destructionPercentage": 16,
+              "order": 101,
+              "defenderTag": "#28JRGPPPU"
+            },
+            {
+              "stars": 1,
+              "destructionPercentage": 16,
+              "order": 102,
+              "defenderTag": "#9PC8VL9Q8"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
@@ -933,6 +946,12 @@
               "destructionPercentage": 99,
               "attackerTag": "#2VPQRV0VC",
               "attackerMapPosition": 15
+            },
+            {
+              "stars": 1,
+              "destructionPercentage": 14,
+              "attackerTag": "#QLRLJ2RC0",
+              "attackerMapPosition": 10
             }
           ],
           "missedAttacks": 0
