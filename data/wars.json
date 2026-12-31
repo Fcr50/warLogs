@@ -10,8 +10,8 @@
       "opponent": {
         "name": "The Attacker",
         "tag": "#PJP02UP8",
-        "stars": 70,
-        "destructionPercentage": 82.03333,
+        "stars": 76,
+        "destructionPercentage": 88.7,
         "members": [
           {
             "tag": "#8GCLYY02U",
@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 85,
-        "destructionPercentage": 96.3
+        "stars": 86,
+        "destructionPercentage": 96.566666
       },
       "sixHourNonAttackers": [
         {
@@ -377,7 +377,14 @@
               "defenderTag": "#PCLRJJUYP"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#29P082UCR",
+              "attackerMapPosition": 11
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -700,7 +707,14 @@
           "townhallLevel": 19,
           "mapPosition": 21,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "attackerTag": "#29P082UCR",
+              "attackerMapPosition": 11
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -749,6 +763,12 @@
               "destructionPercentage": 100,
               "order": 65,
               "defenderTag": "#QRC08C20Y"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 66,
+              "defenderTag": "#YYJ8J9UCL"
             }
           ],
           "defensesReceived": [
