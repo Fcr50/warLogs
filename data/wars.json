@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 86,
-        "destructionPercentage": 96.566666
+        "stars": 87,
+        "destructionPercentage": 96.666664
       },
       "sixHourNonAttackers": [
         {
@@ -838,7 +838,14 @@
           "name": "GLADIADOR!!!",
           "townhallLevel": 19,
           "mapPosition": 24,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 69,
+              "defenderTag": "#8Q0C0V80L"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 1,
