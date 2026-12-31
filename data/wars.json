@@ -10,8 +10,8 @@
       "opponent": {
         "name": "The Attacker",
         "tag": "#PJP02UP8",
-        "stars": 60,
-        "destructionPercentage": 72,
+        "stars": 64,
+        "destructionPercentage": 78.3,
         "members": [
           {
             "tag": "#8GCLYY02U",
@@ -245,7 +245,14 @@
               "defenderTag": "#YJYQL0JVJ"
             }
           ],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 92,
+              "attackerTag": "#9YUGC9QU0",
+              "attackerMapPosition": 22
+            }
+          ],
           "missedAttacks": 0
         },
         {
@@ -447,7 +454,14 @@
           "townhallLevel": 19,
           "mapPosition": 22,
           "attacks": [],
-          "defensesReceived": [],
+          "defensesReceived": [
+            {
+              "stars": 2,
+              "destructionPercentage": 97,
+              "attackerTag": "#9YUGC9QU0",
+              "attackerMapPosition": 22
+            }
+          ],
           "missedAttacks": 0
         },
         {
