@@ -136,8 +136,8 @@
         ]
       },
       "clan": {
-        "stars": 65,
-        "destructionPercentage": 72.73333
+        "stars": 69,
+        "destructionPercentage": 76.666664
       },
       "sixHourNonAttackers": [
         {
@@ -606,7 +606,20 @@
           "name": "Warlord Raivon",
           "townhallLevel": 19,
           "mapPosition": 6,
-          "attacks": [],
+          "attacks": [
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 49,
+              "defenderTag": "#PCLRJJUYP"
+            },
+            {
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 50,
+              "defenderTag": "#2PUVLGPR0"
+            }
+          ],
           "defensesReceived": [
             {
               "stars": 3,
